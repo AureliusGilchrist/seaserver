@@ -164,6 +164,21 @@ jobs:
             console.log(`${Object.keys(files).length} files`)
           ' "$version" "$commit_time"
 
+      # Before the mobile and server builds below, so installed apps get it as soon as it exists.
+      # One commit, force-pushed: the branch never grows, and its head names exactly one
+      # bundle, so a client fetching files at that commit can't mix two builds.
+      - name: Push to the frontend-live branch
+        run: |
+          set -euo pipefail
+          cp -r live live-push
+          cd live-push
+          git init -q -b frontend-live
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add frontend-live.zip frontend-live.json files
+          git commit -q -m "Frontend live build of $SOURCE_SHA"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" frontend-live:frontend-live
+
       # The token-gated copy for the private edition (slim Denshi and slim Android, which ask for a
       # GitHub token on first launch): the same desktop build, plus the mobile frontend bundle,
       # pushed to the private source repository's frontend-private branch. Only a token that can
@@ -235,16 +250,3 @@ jobs:
           git add -A
           git commit -q -m "Server web build of $SOURCE_SHA"
           git push -f "https://x-access-token:${SOURCE_TOKEN}@github.com/$SOURCE_REPO.git" server-web:server-web
-
-      # One commit, force-pushed: the branch never grows, and its head names exactly one
-      # bundle, so a client fetching files at that commit can't mix two builds.
-      - name: Push to the frontend-live branch
-        working-directory: live
-        run: |
-          set -euo pipefail
-          git init -q -b frontend-live
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add frontend-live.zip frontend-live.json files
-          git commit -q -m "Frontend live build of $SOURCE_SHA"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" frontend-live:frontend-live
