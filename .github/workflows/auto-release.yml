@@ -12,9 +12,14 @@ on:
 
 permissions:
   contents: write
+  # Signed build provenance for the installer (proof it was built here, by this workflow).
+  id-token: write
+  attestations: write
 
 env:
   SOURCE_REPO: AureliusGilchrist/seaserver-src
+  # Optional: a VirusTotal API key. When set, each installer is scanned and the scan is linked.
+  VT_API_KEY: ${{ secrets.VT_API_KEY }}
 
 jobs:
   release:
@@ -178,8 +183,48 @@ jobs:
           if (-not (Test-Path $asset)) { throw "Windows Denshi installer is missing: $asset" }
           "asset=$asset" >> $env:GITHUB_OUTPUT
 
+      # Proof the installer is what this workflow built, for anyone whose antivirus doubts it (Norton
+      # flags new unsigned installers by reputation alone): a signed provenance attestation anyone can
+      # check with `gh attestation verify`, its SHA-256 in the release, and (when VT_API_KEY is set)
+      # a VirusTotal scan by ~70 antivirus engines linked from the release notes.
+      - name: Checksum
+        id: sums
+        shell: pwsh
+        env:
+          ASSET: ${{ steps.package.outputs.asset }}
+        run: |
+          $hash = (Get-FileHash -Algorithm SHA256 -LiteralPath $env:ASSET).Hash.ToLower()
+          $name = Split-Path $env:ASSET -Leaf
+          $sums = Join-Path (Split-Path $env:ASSET -Parent) "SHA256SUMS.txt"
+          "$hash  $name" | Out-File -FilePath $sums -Encoding ascii
+          "sha256=$hash" >> $env:GITHUB_OUTPUT
+          "sums=$sums" >> $env:GITHUB_OUTPUT
+
+      - name: Attest build provenance
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: ${{ steps.package.outputs.asset }}
+
+      - name: Scan on VirusTotal
+        id: vt
+        if: env.VT_API_KEY != ''
+        continue-on-error: true
+        shell: pwsh
+        env:
+          VT_API_KEY: ${{ secrets.VT_API_KEY }}
+          ASSET: ${{ steps.package.outputs.asset }}
+          SHA256: ${{ steps.sums.outputs.sha256 }}
+        run: |
+          # Large files go to a one-time upload URL.
+          $up = (curl.exe -s -H "x-apikey: $env:VT_API_KEY" https://www.virustotal.com/api/v3/files/upload_url | ConvertFrom-Json).data
+          curl.exe -s -H "x-apikey: $env:VT_API_KEY" -F "file=@$env:ASSET" $up | Out-Null
+          "url=https://www.virustotal.com/gui/file/$env:SHA256" >> $env:GITHUB_OUTPUT
+
       - name: Publish GitHub release
         env:
+          VT_URL: ${{ steps.vt.outputs.url }}
+          SHA256: ${{ steps.sums.outputs.sha256 }}
+          SUMS: ${{ steps.sums.outputs.sums }}
           GH_TOKEN: ${{ github.token }}
           RELEASE_VERSION: ${{ steps.version.outputs.release_version }}
           ASSET: ${{ steps.package.outputs.asset }}
@@ -188,7 +233,7 @@ jobs:
         run: |
           $tag = "v$env:RELEASE_VERSION"
           $repository = $env:GITHUB_REPOSITORY
-          $assetPaths = @([System.IO.Path]::GetFullPath($env:ASSET))
+          $assetPaths = @([System.IO.Path]::GetFullPath($env:ASSET), [System.IO.Path]::GetFullPath($env:SUMS))
           if ($env:FRONTEND_ZIP) {
             $assetPaths += [System.IO.Path]::GetFullPath($env:FRONTEND_ZIP)
           }
@@ -197,7 +242,17 @@ jobs:
               throw "Release asset is missing: $p"
             }
           }
-          $notes = "Automated Windows Denshi build from commit $env:SOURCE_SHA."
+          $assetName = Split-Path $env:ASSET -Leaf
+          $notes = @(
+            "Automated Windows Denshi build from commit $env:SOURCE_SHA.",
+            "",
+            "**Antivirus warnings (Norton and others):** the installer is not code-signed, so some antivirus flags it as a new, rarely seen file. See the README for why, and how to check it yourself:",
+            "",
+            "- SHA-256 of ``$assetName``: ``$env:SHA256`` (in Windows: ``Get-FileHash .\$assetName``)",
+            "- Built by this repository's GitHub Actions; verify with ``gh attestation verify $assetName --repo $env:GITHUB_REPOSITORY``"
+          )
+          if ($env:VT_URL) { $notes += "- VirusTotal scan: $env:VT_URL" }
+          $notes = $notes -join "`n"
           $maxAttempts = 4
           $published = $false
           for ($attempt = 1; $attempt -le $maxAttempts; $attempt++) {
