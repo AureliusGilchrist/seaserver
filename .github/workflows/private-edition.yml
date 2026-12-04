@@ -23,9 +23,6 @@ on:
 
 permissions:
   contents: read
-  # Signed build provenance for the installers (proof they were built here, by this workflow).
-  id-token: write
-  attestations: write
 
 env:
   SOURCE_REPO: AureliusGilchrist/seaserver-src
@@ -209,42 +206,18 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
 
-      - name: Name the files
-        id: names
-        env:
-          VERSION: ${{ needs.windows.outputs.version }}
-        run: |
-          set -euo pipefail
-          build=$((GITHUB_RUN_NUMBER + 1000))
-          exe="Deus-Ex-Aeternae-Private-Setup-${VERSION}.exe"
-          apk="deus-ex-aeternae-private-${VERSION}.auto.${build}.${GITHUB_RUN_ATTEMPT}.apk"
-          mv windows/private-setup.exe "$exe"
-          mv android/private.apk "$apk"
-          sha256sum "$exe" "$apk" > SHA256SUMS.txt
-          echo "exe=$exe" >> "$GITHUB_OUTPUT"
-          echo "apk=$apk" >> "$GITHUB_OUTPUT"
-          echo "exe_sha=$(sha256sum "$exe" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
-
-      # Proof for antivirus doubts (see the Norton section of the README): signed provenance anyone can
-      # check with `gh attestation verify <file> --repo AureliusGilchrist/seaserver`, and the SHA-256s.
-      - name: Attest build provenance
-        uses: actions/attest-build-provenance@v2
-        with:
-          subject-path: |
-            ${{ steps.names.outputs.exe }}
-            ${{ steps.names.outputs.apk }}
-
       - name: Publish to the installer repository
         env:
           GH_TOKEN: ${{ secrets.INSTALLER_TOKEN || secrets.SOURCE_TOKEN }}
           VERSION: ${{ needs.windows.outputs.version }}
-          exe: ${{ steps.names.outputs.exe }}
-          apk: ${{ steps.names.outputs.apk }}
-          EXE_SHA: ${{ steps.names.outputs.exe_sha }}
         run: |
           set -euo pipefail
           build=$((GITHUB_RUN_NUMBER + 1000))
           tag="v${VERSION}.auto.${build}.${GITHUB_RUN_ATTEMPT}-android"
+          exe="Deus-Ex-Aeternae-Private-Setup-${VERSION}.exe"
+          apk="deus-ex-aeternae-private-${VERSION}.auto.${build}.${GITHUB_RUN_ATTEMPT}.apk"
+          mv windows/private-setup.exe "$exe"
+          mv android/private.apk "$apk"
           cat > notes.md <<EOF
           ### Install
 
@@ -253,17 +226,6 @@ jobs:
 
           On first launch, paste the access token you were given. The app then downloads itself and
           keeps itself up to date — this installer only changes when the app's shell does.
-
-          ### Norton or another antivirus warns about it
-
-          The installer isn't code-signed, so reputation-based antivirus (Norton's "Suspicious file
-          detected") flags it as a new, rarely seen file. That is a guess from how few people have the
-          file, not a virus found in it. To check it yourself:
-
-          - SHA-256 of \`$exe\`: \`$EXE_SHA\` (Windows: \`Get-FileHash .\\$exe\`); all files in \`SHA256SUMS.txt\`.
-          - It was built by GitHub Actions in AureliusGilchrist/seaserver:
-            \`gh attestation verify $exe --repo AureliusGilchrist/seaserver\`
-          - Details: https://github.com/AureliusGilchrist/seaserver#antivirus-warnings-norton
           EOF
-          gh release create "$tag" "$exe" "$apk" SHA256SUMS.txt --repo "$INSTALLER_REPO" \
+          gh release create "$tag" "$exe" "$apk" --repo "$INSTALLER_REPO" \
             --title "Private edition $VERSION" --notes-file notes.md --latest
