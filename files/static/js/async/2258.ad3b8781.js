@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkseanime_web=self.webpackChunkseanime_web||[]).push([["2258"],{21273(e,s,r){function n(){throw Error("This is a test error")}r.r(s),r.d(s,{component:()=>n})}}]);
