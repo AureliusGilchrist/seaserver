@@ -1,0 +1,168 @@
+name: Shinden Release
+
+# Shinden Player: the native 3D edition of Denshi (shinden-native/, Rust + wgpu + Chromium Embedded).
+# Built and published on every push to the source's main that touches it (or the frontend it ships
+# with). Installed copies keep their frontend current on their own from the "frontend-shinden"
+# branch (frontend-live.yml), so a new release is only needed when the native app itself changes;
+# the frontend is still bundled so a fresh install works offline.
+
+on:
+  repository_dispatch:
+    types: [source-push]
+  workflow_dispatch:
+    inputs:
+      sha:
+        description: Source commit to build (empty = the latest main)
+        required: false
+
+permissions:
+  contents: write
+
+env:
+  SOURCE_REPO: AureliusGilchrist/seaserver-src
+
+concurrency:
+  group: shinden-release
+  cancel-in-progress: true
+
+jobs:
+  changes:
+    runs-on: ubuntu-latest
+    outputs:
+      relevant: ${{ steps.check.outputs.relevant }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ secrets.SOURCE_TOKEN }}
+          BEFORE: ${{ github.event.client_payload.before }}
+          AFTER: ${{ github.event.client_payload.sha }}
+          PATTERN: '^(shinden-native/|versions\.json$)'
+        run: |
+          set -uo pipefail
+          relevant=true
+          if [ "$GITHUB_EVENT_NAME" = "repository_dispatch" ] && [ -n "$BEFORE" ] && [ -n "$AFTER" ] && [ -n "${BEFORE//0/}" ]; then
+            if files=$(gh api "repos/$SOURCE_REPO/compare/$BEFORE...$AFTER" --jq '.files[].filename' 2>/dev/null); then
+              count=$(printf '%s\n' "$files" | grep -c . || true)
+              if [ "$count" -lt 300 ] && ! printf '%s\n' "$files" | grep -q -E "$PATTERN"; then
+                relevant=false
+              fi
+            fi
+          fi
+          echo "relevant=$relevant" >> "$GITHUB_OUTPUT"
+
+  release:
+    needs: changes
+    if: needs.changes.outputs.relevant == 'true'
+    runs-on: windows-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.SOURCE_REPO }}
+          ref: ${{ github.event.client_payload.sha || inputs.sha || 'main' }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          persist-credentials: false
+
+      - name: Note the source commit and version
+        id: version
+        shell: pwsh
+        run: |
+          "SOURCE_SHA=$(git rev-parse HEAD)" >> $env:GITHUB_ENV
+          $v = (Get-Content versions.json -Raw | ConvertFrom-Json).version
+          "version=$v" >> $env:GITHUB_OUTPUT
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: true
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: seanime-web/package-lock.json
+
+      - name: Set up Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      # CEF (~300 MB) and the cargo build are cached between runs.
+      - name: Cache cargo and CEF
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            shinden-native/target
+            shinden-native/.cef
+          key: shinden-${{ runner.os }}-${{ hashFiles('shinden-native/Cargo.lock', 'shinden-native/Cargo.toml') }}
+          restore-keys: shinden-${{ runner.os }}-
+
+      - name: Build the Shinden frontend
+        shell: pwsh
+        run: |
+          Push-Location seanime-web
+          npm ci
+          if ($LASTEXITCODE -ne 0) { throw "npm ci failed" }
+          npm run build:shinden
+          if ($LASTEXITCODE -ne 0) { throw "build:shinden failed" }
+          Pop-Location
+
+      - name: Build the server sidecar
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path "web" | Out-Null
+          Set-Content -LiteralPath "web\.placeholder" -Value "Shinden sidecar build placeholder."
+          go build -trimpath '-ldflags=-s -w' -tags=nosystray -o seanime.exe .
+          if ($LASTEXITCODE -ne 0) { throw "server build failed" }
+
+      - name: Build Shinden Player
+        shell: pwsh
+        working-directory: shinden-native
+        run: |
+          cargo build --release --locked
+          if ($LASTEXITCODE -ne 0) { cargo build --release; if ($LASTEXITCODE -ne 0) { throw "cargo build failed" } }
+
+      - name: Package
+        id: package
+        shell: pwsh
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          $out = "dist\Shinden Player"
+          New-Item -ItemType Directory -Force -Path $out, "$out\binaries" | Out-Null
+          Copy-Item shinden-native\target\release\shinden-player.exe "$out\Shinden Player.exe"
+          # The Chromium Embedded runtime: next to the exe, as libcef expects.
+          $cef = Get-ChildItem shinden-native\.cef -Recurse -Filter libcef.dll | Select-Object -First 1
+          if (-not $cef) { throw "libcef.dll not found under shinden-native\.cef" }
+          $release = $cef.Directory.FullName
+          Get-ChildItem $release -File | Where-Object { $_.Extension -in ".dll", ".pak", ".dat", ".bin", ".json" } | Copy-Item -Destination $out
+          $resources = Join-Path (Split-Path $release -Parent) "Resources"
+          foreach ($dir in @($release, $resources)) {
+            if (Test-Path $dir) {
+              Get-ChildItem $dir -File | Where-Object { $_.Extension -in ".pak", ".dat" } | Copy-Item -Destination $out -Force
+              if (Test-Path "$dir\locales") { Copy-Item "$dir\locales" "$out\locales" -Recurse -Force }
+            }
+          }
+          Copy-Item seanime-web\out-shinden "$out\web" -Recurse
+          Copy-Item seanime.exe "$out\binaries\seanime-server-windows.exe"
+          $zip = "shinden-player-$env:VERSION-windows-x64.zip"
+          Compress-Archive -Path "dist\Shinden Player" -DestinationPath $zip -Force
+          "asset=$zip" >> $env:GITHUB_OUTPUT
+
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.version }}
+          ASSET: ${{ steps.package.outputs.asset }}
+        shell: pwsh
+        run: |
+          $tag = "shinden-v$env:VERSION-$env:GITHUB_RUN_NUMBER"
+          $notes = "Shinden Player (native 3D edition) from commit $env:SOURCE_SHA. Unzip and run Shinden Player.exe."
+          for ($attempt = 1; $attempt -le 4; $attempt++) {
+            gh release create $tag $env:ASSET --repo $env:GITHUB_REPOSITORY --title "Shinden Player $env:VERSION" --notes $notes --prerelease
+            if ($LASTEXITCODE -eq 0) { exit 0 }
+            Start-Sleep -Seconds ([int][Math]::Pow(2, $attempt + 1))
+          }
+          throw "Failed to publish $tag"
