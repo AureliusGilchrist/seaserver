@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkseanime_web=self.webpackChunkseanime_web||[]).push([["8825"],{42688(e,n,a){a.d(n,{Route:()=>t});var s=a(80562);let t=(0,a(58932).uV)("/_main/entry/")({component:s.a9})}}]);
