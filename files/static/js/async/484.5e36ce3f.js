@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkseanime_web=self.webpackChunkseanime_web||[]).push([["484"],{4863(e,n,s){s.d(n,{Route:()=>u});var a=s(1393);let u=(0,s(58932).uV)("/_main/news/")({component:a.A})}}]);

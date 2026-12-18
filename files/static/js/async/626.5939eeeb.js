@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkseanime_web=self.webpackChunkseanime_web||[]).push([["626"],{97846(e,n,t){t.d(n,{Route:()=>u});var a=t(72361),c=t(46605),s=t(64163);let u=(0,t(58932).uV)("/_main/anime/")({component:function(){let e,n=(0,c.c)(1);return n[0]===Symbol.for("react.memo_cache_sentinel")?(e=(0,a.jsx)(s.uZ,{}),n[0]=e):e=n[0],e}})}}]);
