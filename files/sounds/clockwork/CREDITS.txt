@@ -1,0 +1,81 @@
+Clockwork: a sound pack for Senshi
+
+Recordings by Versilian Studios (VCSL, VSCO 2), rubberduck and artisticdude
+Licence: CC0
+https://github.com/sgossner/VCSL
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/clockwork.txt
+
+The recordings used
+
+Versilian Studios LLC and contributors, CC0, https://github.com/sgossner/VCSL
+    VCSL/Idiophones/Struck Idiophones/Anvil/Anvil_Hit1_v2_rr1_Mid.wav
+    VCSL/Idiophones/Struck Idiophones/Anvil/Anvil_Hit2_v2_rr1_Mid.wav
+    VCSL/Idiophones/Struck Idiophones/Anvil/Anvil_Hit3_v1_rr1_Mid.wav
+    VCSL/Idiophones/Struck Idiophones/Brake Drum/BrakeDrum1_Hammer_v2_rr1_Mid.wav
+    VCSL/Idiophones/Struck Idiophones/Glockenspiel/glock_loud_C5_01.wav
+    VCSL/Idiophones/Struck Idiophones/Glockenspiel/glock_loud_C6_01.wav
+    VCSL/Idiophones/Struck Idiophones/Glockenspiel/glock_loud_G4_01.wav
+    VCSL/Idiophones/Struck Idiophones/Glockenspiel/glock_loud_G5_01.wav
+    VCSL/Idiophones/Struck Idiophones/Glockenspiel/glock_medium_G6_01.wav
+    VCSL/Idiophones/Struck Idiophones/Hand Chimes/sus_C4_r01_main.wav
+    VCSL/Idiophones/Struck Idiophones/Hand Chimes/sus_C5_r01_main.wav
+    VCSL/Idiophones/Struck Idiophones/Hand Chimes/sus_E4_r01_main.wav
+    VCSL/Idiophones/Struck Idiophones/Hand Chimes/sus_F#4_r01_main.wav
+    VCSL/Idiophones/Struck Idiophones/Hand Chimes/sus_F#5_r01_main.wav
+    VCSL/Idiophones/Struck Idiophones/Ratchet/Ratchet1_Crank_rr1_Mid.wav
+    VCSL/Idiophones/Struck Idiophones/Ratchet/Ratchet1_Crank_rr3_Mid.wav
+    VCSL/Idiophones/Struck Idiophones/Ratchet/Ratchet1_Fast_rr1_Mid.wav
+    VCSL/Idiophones/Struck Idiophones/Ratchet/Ratchet1_Slow_rr1_Mid.wav
+    VCSL/Idiophones/Struck Idiophones/Ratchet/Ratchet2_Crank_v1_rr1_Mid.wav
+    VCSL/Idiophones/Struck Idiophones/Ratchet/Ratchet2_Crank_v1_rr2_Mid.wav
+    VCSL/Idiophones/Struck Idiophones/Ratchet/Ratchet2_Fast_rr1_Mid.wav
+    VCSL/Idiophones/Struck Idiophones/Ratchet/Ratchet2_Slow_rr1_Mid.wav
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+    metalwood/lock_open_01.ogg
+    metalwood/metal_close_01.ogg
+    metalwood/metal_hit_01.ogg
+    metalwood/metal_hit_02.ogg
+    metalwood/metal_hit_05.ogg
+    metalwood/metal_open_01.ogg
+    metalwood/metal_sheet_01.ogg
+    metalwood/metal_sheet_05.ogg
+    metalwood/metal_sheet_06.ogg
+    metalwood/metal_slam_01.ogg
+    metalwood/metal_spring_01.ogg
+    metalwood/metal_spring_02.ogg
+    metalwood/tools_05.ogg
+    metalwood/tools_08.ogg
+    metalwood/wood_hit_07.ogg
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-sfx
+    sfx100/bell_01.ogg
+    sfx100/bell_02.ogg
+    sfx100/bell_03.ogg
+    sfx100/machine_01.ogg
+    sfx100/machine_02.ogg
+    sfx100/metal_01.ogg
+    sfx100/metal_02.ogg
+    sfx100/metal_03.ogg
+    sfx100/metal_07.ogg
+    sfx100/metal_08.ogg
+    sfx100/metal_10.ogg
+    sfx100/paper_01.ogg
+    sfx100/spring_05.ogg
+    sfx100/spring_08.ogg
+    sfx100/spring_09.ogg
+    sfx100/switch_01.ogg
+    sfx100/switch_02.ogg
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-sfx-2
+    sfx100b/sfx100v2_air_02.ogg
+    sfx100b/sfx100v2_metal_02.ogg
+    sfx100b/sfx100v2_metal_05.ogg
+    sfx100b/sfx100v2_switch_01.ogg
+    sfx100b/sfx100v2_switch_02.ogg
+
+artisticdude, CC0, https://opengameart.org/content/swishes-sound-pack
+    swishes/swishes/swish-7.wav

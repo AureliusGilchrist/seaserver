@@ -1,0 +1,76 @@
+Harvest Village: a sound pack for Senshi
+
+Recordings by Versilian Studios (VCSL, VSCO 2), rubberduck and artisticdude
+Licence: CC0
+https://github.com/sgossner/VCSL
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/village.txt
+
+The recordings used
+
+Versilian Studios LLC and contributors, CC0, https://github.com/sgossner/VCSL
+    VCSL/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/Sus/StdOcarina_Sus_A3.wav
+    VCSL/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/Sus/StdOcarina_Sus_B3.wav
+    VCSL/Aerophones/Edge-blown Aerophones/Ocarina, Typical/Sustains/Sus/StdOcarina_Sus_E4.wav
+    VCSL/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B3_k12_vl3_rr2.wav
+    VCSL/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_F#3_k10_vl3_rr2.wav
+    VCSL/Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_G#3_k11_vl3_rr2.wav
+    VCSL/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_B4_k23_50_100_rr2.wav
+    VCSL/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_C#2_k10_50_100_rr2.wav
+    VCSL/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_C#3_k16_50_100_rr2.wav
+    VCSL/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_C#4_k5_50_100_rr2.wav
+    VCSL/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_D#3_k7_50_100_rr2.wav
+    VCSL/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_D#4_k20_50_100_rr2.wav
+    VCSL/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_G2_k15_50_100_rr2.wav
+    VCSL/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_G3_k6_50_100_rr2.wav
+    VCSL/Idiophones/Plucked Idiophones/Kalimba, Tanzania/MBira3_pluck_Main_G4_k22_50_100_rr2.wav
+    VCSL/Idiophones/Struck Idiophones/Hand Chimes/sus_C4_r01_main.wav
+    VCSL/Idiophones/Struck Idiophones/Hand Chimes/sus_C5_r01_main.wav
+    VCSL/Idiophones/Struck Idiophones/Hand Chimes/sus_C6_r01_main.wav
+    VCSL/Idiophones/Struck Idiophones/Hand Chimes/sus_E5_r01_main.wav
+    VCSL/Idiophones/Struck Idiophones/Hand Chimes/sus_F#4_r01_main.wav
+    VCSL/Idiophones/Struck Idiophones/Hand Chimes/sus_F#5_r01_main.wav
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+    metalwood/wood_close_01.ogg
+    metalwood/wood_hit_05.ogg
+    metalwood/wood_hit_07.ogg
+    metalwood/wood_hit_09.ogg
+
+rubberduck, CC0, https://opengameart.org/content/80-cc0-rpg-sfx
+    rpg80/book_01.ogg
+    rpg80/book_02.ogg
+    rpg80/item_coins_01.ogg
+    rpg80/item_coins_02.ogg
+    rpg80/item_misc_01.ogg
+    rpg80/item_wood_02.ogg
+    rpg80/item_wood_03.ogg
+
+artisticdude, CC0, https://opengameart.org/content/rpg-sound-pack
+    rpgpack/RPG Sound Pack/inventory/bubble.wav
+    rpgpack/RPG Sound Pack/inventory/bubble2.wav
+    rpgpack/RPG Sound Pack/inventory/cloth.wav
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-sfx
+    sfx100/dishes_02.ogg
+    sfx100/paper_04.ogg
+    sfx100/plop_01.ogg
+    sfx100/plop_02.ogg
+    sfx100/pot_01.ogg
+    sfx100/pot_02.ogg
+    sfx100/switch_01.ogg
+    sfx100/wooded_box_open.ogg
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-sfx-2
+    sfx100b/sfx100v2_footstep_01.ogg
+    sfx100b/sfx100v2_footstep_wood_03.ogg
+    sfx100b/sfx100v2_glass_01.ogg
+    sfx100b/sfx100v2_glass_02.ogg
+    sfx100b/sfx100v2_glass_04.ogg
+    sfx100b/sfx100v2_loop_water_01.ogg
+
+artisticdude, CC0, https://opengameart.org/content/swishes-sound-pack
+    swishes/swishes/swish-13.wav
+    swishes/swishes/swish-7.wav

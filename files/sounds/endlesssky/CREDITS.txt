@@ -1,0 +1,63 @@
+Endless Sky: a sound pack for Senshi
+
+Recordings by Michael Zahniser, Saugia, Lia Gerty, Azure, Daeridanii and others (Endless Sky)
+Licence: Public domain, CC BY-SA 4.0 and CC BY 3.0
+https://endless-sky.github.io
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/endlesssky.txt
+
+The recordings used
+
+Saugia, public-domain
+    endless-sky/sounds/avgi launch external.wav
+    endless-sky/sounds/avgi launch internal.wav
+    endless-sky/sounds/coalition launch.wav
+    endless-sky/sounds/hai launch.wav
+    endless-sky/sounds/human launch.wav
+    endless-sky/sounds/korath launch external.wav
+    endless-sky/sounds/korath launch.wav
+    endless-sky/sounds/locust blaster.wav
+    endless-sky/sounds/magic am.wav
+    endless-sky/sounds/remnant launch external.wav
+
+Various, public-domain
+    endless-sky/sounds/buzzer am.wav
+    endless-sky/sounds/excavator~.wav
+    endless-sky/sounds/heaver hyperspace hit.wav
+    endless-sky/sounds/heaver.wav
+    endless-sky/sounds/hyperdrive in.wav
+    endless-sky/sounds/hyperdrive out.wav
+    endless-sky/sounds/inhibitor.wav
+    endless-sky/sounds/jump in.wav
+    endless-sky/sounds/jump out.wav
+    endless-sky/sounds/landing.wav
+    endless-sky/sounds/mine deploy.wav
+    endless-sky/sounds/mod blaster.wav
+    endless-sky/sounds/organ drive out.wav
+    endless-sky/sounds/particle.wav
+    endless-sky/sounds/proton.wav
+    endless-sky/sounds/pug anti-missile.wav
+    endless-sky/sounds/pulse.wav
+    endless-sky/sounds/scan~.wav
+    endless-sky/sounds/seeker.wav
+    endless-sky/sounds/shunt-strike.wav
+    endless-sky/sounds/ui/buzz soft.wav
+    endless-sky/sounds/ui/click soft.wav
+    endless-sky/sounds/ui/click.wav
+    endless-sky/sounds/ui/fail.wav
+    endless-sky/sounds/ui/target.wav
+    endless-sky/sounds/warder.wav
+
+Azure, CC-BY-SA-4.0
+    endless-sky/sounds/clink.wav
+
+Public Domain, public-domain
+    endless-sky/sounds/firelight.wav
+
+michael_kur95, CC-BY-3.0, https://freesound.org/people/michael_kur95/sounds/332993/
+    endless-sky/sounds/hion~.wav
+
+Lineth (https://github.com/Lineth), CC-BY-SA-4.0
+    endless-sky/sounds/thrasher.wav

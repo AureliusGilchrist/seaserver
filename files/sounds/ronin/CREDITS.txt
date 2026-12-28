@@ -1,0 +1,83 @@
+Ronin: a sound pack for Senshi
+
+Recordings by Versilian Studios (VCSL, VSCO 2), Ben Jaszczak, Brian Nelson, StarNinjas, artisticdude and rubberduck
+Licence: CC0
+https://github.com/sgossner/VCSL
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/ronin.txt
+
+The recordings used
+
+Versilian Studios LLC and contributors, CC0, https://github.com/sgossner/VCSL
+    VCSL/Chordophones/Zithers/Dan Tranh/Gliss/Gliss_Dwn_Med_mf_1.wav
+    VCSL/Chordophones/Zithers/Dan Tranh/Gliss/Gliss_Up_Med_ff_1.wav
+    VCSL/Chordophones/Zithers/Dan Tranh/Normal/B3_mf_1.wav
+    VCSL/Chordophones/Zithers/Dan Tranh/Normal/B4_mf_1.wav
+    VCSL/Chordophones/Zithers/Dan Tranh/Normal/D#2_ff_1.wav
+    VCSL/Chordophones/Zithers/Dan Tranh/Normal/D#2_mf_1.wav
+    VCSL/Chordophones/Zithers/Dan Tranh/Normal/D#3_mf_1.wav
+    VCSL/Chordophones/Zithers/Dan Tranh/Normal/D#4_mf_1.wav
+    VCSL/Chordophones/Zithers/Dan Tranh/Normal/F#2_ff_1.wav
+    VCSL/Chordophones/Zithers/Dan Tranh/Normal/F#3_mf_1.wav
+    VCSL/Chordophones/Zithers/Dan Tranh/Normal/F#4_mf_1.wav
+    VCSL/Chordophones/Zithers/Dan Tranh/Normal/G#3_mf_1.wav
+    VCSL/Chordophones/Zithers/Dan Tranh/Normal/b2_mf_1.wav
+    VCSL/Chordophones/Zithers/Dan Tranh/Vibrato/B3_vib_mf_1.wav
+    VCSL/Idiophones/Struck Idiophones/Claves/Legacy/claves_mf.wav
+    VCSL/Idiophones/Struck Idiophones/Claves/Legacy/claves_mp.wav
+    VCSL/Idiophones/Struck Idiophones/Claves/Legacy/claves_pp1.wav
+    VCSL/Idiophones/Struck Idiophones/Woodblock/wood_click3_vl1.wav
+    VCSL/Idiophones/Struck Idiophones/Woodblock/wood_click_f_rr1.wav
+    VCSL/Idiophones/Struck Idiophones/Woodblock/wood_click_f_rr2.wav
+    VCSL/Idiophones/Struck Idiophones/Woodblock/wood_click_mp.wav
+    VCSL/Idiophones/Struck Idiophones/Woodblock/wood_click_pp_rr1.wav
+    VCSL/Idiophones/Struck Idiophones/Woodblock/wood_click_pp_rr2.wav
+    VCSL/Idiophones/Struck Idiophones/Woodblock/wood_click_pp_rr3.wav
+
+Versilian Studios LLC, CC0, https://github.com/sgossner/VSCO-2-CE
+    VSCO-2-CE/VSCO 1 Percussion/drums/other/ethnic/giant/hand/EthnicLargeHand_hit_f_1.wav
+    VSCO-2-CE/VSCO 1 Percussion/drums/other/ethnic/giant/hand/EthnicLargeHand_hit_p_1.wav
+    VSCO-2-CE/VSCO 1 Percussion/drums/other/ethnic/giant/mallet/EthnicLargeMallet_hit_f_1.wav
+    VSCO-2-CE/VSCO 1 Percussion/drums/other/ethnic/giant/mallet/EthnicLargeMallet_hit_mf_1.wav
+    VSCO-2-CE/VSCO 1 Percussion/varWood/log_drum/slitdrum0_mp_1.wav
+    VSCO-2-CE/VSCO 1 Percussion/varWood/log_drum/slitdrum0_mp_2.wav
+    VSCO-2-CE/VSCO 1 Percussion/varWood/log_drum/slitdrum0_mp_3.wav
+    VSCO-2-CE/VSCO 1 Percussion/varWood/log_drum/slitdrum1_mp_1.wav
+    VSCO-2-CE/VSCO 1 Percussion/varWood/log_drum/slitdrum2_mp_1.wav
+    VSCO-2-CE/VSCO 1 Percussion/varWood/log_drum/slitdrum3_mp_1.wav
+    VSCO-2-CE/Woodwinds/Flute/expvib/LDFlute_expvib_E4_v1_1.wav
+
+Ben Jaszczak and Brian Nelson, CC0, https://opengameart.org
+    medieval1/Katana Sheath Fast.wav
+    medieval1/Katana Sheath Slow.wav
+    medieval1/Katana Swing.wav
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+    metalwood/wood_hit_07.ogg
+    metalwood/wood_slam_01.ogg
+
+rubberduck, CC0, https://opengameart.org/content/80-cc0-rpg-sfx
+    rpg80/item_wood_01.ogg
+    rpg80/item_wood_02.ogg
+    rpg80/item_wood_03.ogg
+
+artisticdude, CC0, https://opengameart.org/content/rpg-sound-pack
+    rpgpack/RPG Sound Pack/battle/sword-unsheathe3.wav
+    rpgpack/RPG Sound Pack/battle/sword-unsheathe5.wav
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-sfx
+    sfx100/paper_03.ogg
+
+artisticdude, CC0, https://opengameart.org/content/swishes-sound-pack
+    swishes/swishes/swish-10.wav
+    swishes/swishes/swish-12.wav
+    swishes/swishes/swish-13.wav
+    swishes/swishes/swish-2.wav
+    swishes/swishes/swish-3.wav
+    swishes/swishes/swish-5.wav
+    swishes/swishes/swish-8.wav
+
+StarNinjas, CC0, https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes
+    sword1/sword - StarNinjas/sword.7.ogg

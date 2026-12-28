@@ -1,0 +1,68 @@
+Unciv: a sound pack for Senshi
+
+Recordings by Yair Morgenstern and the Freesound authors named in Unciv's credits
+Licence: CC0, CC BY 3.0 and CC BY 4.0
+https://github.com/yairm210/Unciv
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/unciv.txt
+
+The recordings used
+
+the Unciv team, from CC0 sounds, CC0
+    Unciv/android/assets/sounds/WLTK.ogg
+    Unciv/android/assets/sounds/notification1.mp3
+    Unciv/android/assets/sounds/notification2.mp3
+
+Level up <https://freesound.org/people/Bastianhallo/sounds/682633/> By Bastianhallo as 'chimes' for special actions (free tech, build city, hurry wonder etc.) (CC0), CC0
+    Unciv/android/assets/sounds/chimes.mp3
+
+Short Choir <https://freesound.org/people/Breviceps/sounds/444491/> by Breviceps as 'choir' for free great person pick (CC0), CC0
+    Unciv/android/assets/sounds/choir.mp3
+
+Soft two-fingered snap <https://freesound.org/people/EathanMarkson/sounds/388958/> By EathanMarkson as 'click' for most clicks (CC0), CC0
+    Unciv/android/assets/sounds/click.mp3
+
+Coin <https://freesound.org/people/TheDJoe93/sounds/97373/> By TheDJoe93 as 'coin' for purchasing tiles and constructions (CC0), CC0
+    Unciv/android/assets/sounds/coin.mp3
+
+SawInOut01 <https://freesound.org/people/kingof_thelab/sounds/340243/> By kingof_thelab for construction picking? (CC BY 3.0), CC BY 3.0
+    Unciv/android/assets/sounds/construction.mp3
+
+Chain Snare #1 <https://freesound.org/people/lovesbody/sounds/322079/> By lovesbody as 'fortify' (CC BY 4.0), CC BY 4.0
+    Unciv/android/assets/sounds/fortify.mp3
+
+wpn 1 generic <https://freesound.org/people/SlavicMagic/sounds/446016/> By SlavicMagic as 'metalhit' for metal melee sounds (CC0), CC0
+    Unciv/android/assets/sounds/metalhit.mp3
+
+Metal hit slide <https://freesound.org/people/orginaljun/sounds/149102/> by orginaljun as 'nonmetalhit' for pre-metal melee sounds (CC BY 4.0), CC BY 4.0
+    Unciv/android/assets/sounds/nonmetalhit.mp3
+
+Pencil1 <https://freesound.org/people/stijn/sounds/43673/> By stijn as 'paper' for opening and closing the tech picker (CC0), CC0
+    Unciv/android/assets/sounds/paper.mp3
+
+Scribble_short <https://freesound.org/people/waldram/sounds/257518/> By waldram as 'policy' for adopting policies (CC0), CC0
+    Unciv/android/assets/sounds/policy.mp3
+
+Military kick <https://freesound.org/people/Dodgy%20C/sounds/72070/> By Dodgy C as 'promote' for unit promotions (CC BY 3.0), CC BY 3.0
+    Unciv/android/assets/sounds/promote.mp3
+
+Tank reload <https://freesound.org/people/KieranKeegan/sounds/418882/> By KieranKeegan as 'setup' for siege unit setup (CC0), CC0
+    Unciv/android/assets/sounds/setup.mp3
+
+Woosh <https://soundbible.com/2068-Woosh.html> by Mark DiAngelo as 'slider' sound (CC BY 3.0), CC BY 3.0
+    Unciv/android/assets/sounds/slider.mp3
+
+fast simple chop 1 <https://freesound.org/people/dave.des/sounds/127196/> By dave.dev as 'whoosh' for moving units around, also in edited form to produce the 'swap units' sound. (CC0), CC0
+    Unciv/android/assets/sounds/swap.mp3
+    Unciv/android/assets/sounds/whoosh.mp3
+
+Hit Impact <https://freesound.org/people/Mrguff/sounds/369711/> by Mrguff as 'throw' for catapult & trebuchet attacks (CC0), CC0
+    Unciv/android/assets/sounds/throw.mp3
+
+Level up <https://freesound.org/people/Marregheriti/sounds/266100/> By Marregheriti as 'upgrade' for upgrading units (CC0), CC0
+    Unciv/android/assets/sounds/upgrade.mp3
+
+Large wooden wagon <https://freesound.org/people/craigsmith/sounds/675230/> by Craig Smith as 'connect road' sound (CC0), CC0
+    Unciv/android/assets/sounds/wagon.mp3

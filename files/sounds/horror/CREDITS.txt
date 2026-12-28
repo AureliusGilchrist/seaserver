@@ -1,0 +1,75 @@
+The Ward: a sound pack for Senshi
+
+Recordings by Little Robot Sound Factory (Horror Sound Library), Versilian Studios (VCSL, VSCO 2), rubberduck and qubodup
+Licence: CC BY 3.0 and CC0
+https://opengameart.org/content/horror-sound-effects-library
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/horror.txt
+
+The recordings used
+
+Versilian Studios LLC and contributors, CC0, https://github.com/sgossner/VCSL
+    VCSL/Chordophones/Zithers/Psaltery, Bowed and Plucked/LongBow/BowedPsaltery_D4_Main_LongBow_rr1.wav
+    VCSL/Chordophones/Zithers/Psaltery, Bowed and Plucked/LongBow/BowedPsaltery_E4_Main_LongBow_rr2.wav
+    VCSL/Chordophones/Zithers/Psaltery, Bowed and Plucked/Pluck/BowedPsaltery_E4_Main_Pluck_rr2.wav
+    VCSL/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Fast/glass1_D#4_Fast_1_main.wav
+    VCSL/Idiophones/Struck Idiophones/Vibraphone/Bowed/Vibes_bowed_D4_rr1_Main.wav
+    VCSL/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A4_v1_rr1_Main.wav
+    VCSL/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_B3_v1_rr1_Main.wav
+    VCSL/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C5_v1_rr1_Main.wav
+    VCSL/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E3_v1_rr2_Main.wav
+    VCSL/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_E5_v1_rr1_Main.wav
+    VCSL/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F4_v1_rr1_Main.wav
+
+Versilian Studios LLC, CC0, https://github.com/sgossner/VSCO-2-CE
+    VSCO-2-CE/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr1.wav
+    VSCO-2-CE/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_D1_v1_rr1.wav
+    VSCO-2-CE/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E0_v1_rr1.wav
+    VSCO-2-CE/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr1.wav
+    VSCO-2-CE/Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_F#1_v1_rr1.wav
+    VSCO-2-CE/Strings/Solo Contrabass/Trem/BKCtbss_Trem_E0_v1_rr1.wav
+    VSCO-2-CE/Strings/Solo Contrabass/Trem/BKCtbss_Trem_E1_v1_rr1.wav
+
+Iwan 'qubodup' Gabovitch, CC0, https://opengameart.org/content/door-open-door-close-set
+    doors/qubodup-DoorSet/ogg/qubodup-DoorClose04.ogg
+
+Little Robot Sound Factory (www.littlerobotsoundfactory.com), CC BY 3.0, https://opengameart.org/content/horror-sound-effects-library
+    horror/Horror Sound Library/Mp3/Bloop Drip/Blood_Drip_00.mp3
+    horror/Horror Sound Library/Mp3/Bloop Drip/Blood_Drip_01.mp3
+    horror/Horror Sound Library/Mp3/Bloop Drip/Blood_Drip_02.mp3
+    horror/Horror Sound Library/Mp3/Bloop Drip/Blood_Drip_03.mp3
+    horror/Horror Sound Library/Mp3/Bloop Drip/Blood_Drip_05.mp3
+    horror/Horror Sound Library/Mp3/Bloop Drip/Blood_Drip_08.mp3
+    horror/Horror Sound Library/Mp3/Gate_Open_00.mp3
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+    metalwood/keys_02.ogg
+    metalwood/wood_close_01.ogg
+    metalwood/wood_squeak_01.ogg
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-sfx
+    sfx100/door_01.ogg
+    sfx100/door_02.ogg
+    sfx100/hit_04.ogg
+    sfx100/paper_02.ogg
+    sfx100/plop_01.ogg
+    sfx100/plop_02.ogg
+    sfx100/pot_01.ogg
+    sfx100/pot_02.ogg
+    sfx100/switch_01.ogg
+    sfx100/switch_02.ogg
+    sfx100/wooden_01.ogg
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-sfx-2
+    sfx100b/sfx100v2_footstep_wood_01.ogg
+    sfx100b/sfx100v2_misc_03.ogg
+    sfx100b/sfx100v2_switch_01.ogg
+    sfx100b/sfx100v2_switch_02.ogg
+
+artisticdude, CC0, https://opengameart.org/content/swishes-sound-pack
+    swishes/swishes/swish-11.wav
+    swishes/swishes/swish-13.wav
+    swishes/swishes/swish-2.wav
+    swishes/swishes/swish-5.wav

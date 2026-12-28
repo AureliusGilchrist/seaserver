@@ -1,0 +1,45 @@
+Mindustry: a sound pack for Senshi
+
+Recordings by Anuken and the Mindustry contributors
+Licence: GPL 3
+https://github.com/Anuken/Mindustry
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/mindustry.txt
+
+The recordings used
+
+Anuken and the Mindustry contributors, GPL 3, https://github.com/Anuken/Mindustry
+    Mindustry/core/assets/sounds/block/blockHeal.ogg
+    Mindustry/core/assets/sounds/block/blockPlace1.ogg
+    Mindustry/core/assets/sounds/block/blockPlace2.ogg
+    Mindustry/core/assets/sounds/block/blockPlace3.ogg
+    Mindustry/core/assets/sounds/block/blockRepair.ogg
+    Mindustry/core/assets/sounds/block/blockRotate.ogg
+    Mindustry/core/assets/sounds/block/click.ogg
+    Mindustry/core/assets/sounds/block/coreLand.ogg
+    Mindustry/core/assets/sounds/block/door.ogg
+    Mindustry/core/assets/sounds/block/healWave.ogg
+    Mindustry/core/assets/sounds/block/massdriver.ogg
+    Mindustry/core/assets/sounds/block/massdriverReceive.ogg
+    Mindustry/core/assets/sounds/block/padLand.ogg
+    Mindustry/core/assets/sounds/block/payloadDrop1.ogg
+    Mindustry/core/assets/sounds/block/payloadDrop3.ogg
+    Mindustry/core/assets/sounds/block/payloadPickup.ogg
+    Mindustry/core/assets/sounds/block/shieldHit.ogg
+    Mindustry/core/assets/sounds/block/shieldWave.ogg
+    Mindustry/core/assets/sounds/block/unitCreate.ogg
+    Mindustry/core/assets/sounds/block/unitCreateBig.ogg
+    Mindustry/core/assets/sounds/charge/chargeLancer.ogg
+    Mindustry/core/assets/sounds/movement/mechStepSmall.ogg
+    Mindustry/core/assets/sounds/movement/shipMove.ogg
+    Mindustry/core/assets/sounds/movement/tankMoveSmall.ogg
+    Mindustry/core/assets/sounds/shoot/shoot.ogg
+    Mindustry/core/assets/sounds/ui/uiBack.ogg
+    Mindustry/core/assets/sounds/ui/uiButton.ogg
+    Mindustry/core/assets/sounds/ui/uiChat.ogg
+    Mindustry/core/assets/sounds/ui/uiFavorite.ogg
+    Mindustry/core/assets/sounds/ui/uiNotify.ogg
+    Mindustry/core/assets/sounds/ui/uiUnlock.ogg
+    Mindustry/core/assets/sounds/ui/waveSpawn.ogg

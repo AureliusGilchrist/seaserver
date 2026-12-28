@@ -1,0 +1,43 @@
+Shattered Pixel Dungeon: a sound pack for Senshi
+
+Recordings by Evan Debenham and Watabou (Shattered Pixel Dungeon)
+Licence: GPL 3
+https://github.com/00-Evan/shattered-pixel-dungeon
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/pixeldungeon.txt
+
+The recordings used
+
+Evan Debenham and Watabou, GPL 3, https://github.com/00-Evan/shattered-pixel-dungeon
+    shattered-pixel-dungeon/core/src/main/assets/sounds/badge.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/challenge.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/charms.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/click.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/cursed.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/debuff.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/degrade.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/descend.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/dewdrop.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/door_open.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/evoke.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/gold.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/grass.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/hit_parry.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/item.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/levelup.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/lullaby.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/meld.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/miss.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/plant.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/puff.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/read.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/secret.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/step.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/sturdy.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/teleport.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/tomb.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/trap.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/water.mp3
+    shattered-pixel-dungeon/core/src/main/assets/sounds/zap.mp3

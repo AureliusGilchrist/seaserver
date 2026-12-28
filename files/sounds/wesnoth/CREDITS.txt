@@ -1,0 +1,77 @@
+Battle for Wesnoth: a sound pack for Senshi
+
+Recordings by The Battle for Wesnoth project
+Licence: GPL 2+, CC BY-SA 4.0 and CC0
+https://www.wesnoth.org
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/wesnoth.txt
+
+The recordings used
+
+(pawsound), CC0
+    wesnoth/data/campaigns/The_Deceivers_Gambit/sounds/door-close.wav
+
+unknown, GNU GPL v2+
+    wesnoth/data/campaigns/The_Deceivers_Gambit/sounds/gate-fall.ogg
+    wesnoth/data/core/sounds/heal.wav
+
+(RICHERlandTV);(dalas), CC BY-SA 4.0
+    wesnoth/data/campaigns/The_Deceivers_Gambit/sounds/skill-illusion-quiet.wav
+
+(alanmcki);(dalas), CC BY-SA 4.0
+    wesnoth/data/campaigns/The_Deceivers_Gambit/sounds/skill-polymorph-quiet.wav
+
+Lari Nieminen(zookeeper), GNU GPL v2+
+    wesnoth/data/core/sounds/bow-puny-miss.ogg
+    wesnoth/data/core/sounds/crossbow-miss.ogg
+    wesnoth/data/core/sounds/fist.ogg
+    wesnoth/data/core/sounds/gold.ogg
+    wesnoth/data/core/sounds/hatchet-miss.wav
+    wesnoth/data/core/sounds/horn-signals/horn-1.ogg
+    wesnoth/data/core/sounds/horn-signals/horn-3.ogg
+    wesnoth/data/core/sounds/magic-faeriefire-miss.ogg
+    wesnoth/data/core/sounds/magic-faeriefire.ogg
+    wesnoth/data/core/sounds/magic-missile-1.ogg
+    wesnoth/data/core/sounds/magic-missile-2.ogg
+    wesnoth/data/core/sounds/magic-thorns-1.ogg
+    wesnoth/data/core/sounds/magic-thorns-2.ogg
+    wesnoth/data/core/sounds/miss-2.ogg
+    wesnoth/data/core/sounds/miss-3.ogg
+    wesnoth/data/core/sounds/spear-miss.ogg
+    wesnoth/data/core/sounds/sword-1.ogg
+    wesnoth/data/core/sounds/throw-1.wav
+    wesnoth/data/core/sounds/throw-3.wav
+    wesnoth/sounds/checkbox.wav
+    wesnoth/sounds/join.wav
+    wesnoth/sounds/slider.wav
+    wesnoth/sounds/timer.wav
+
+Leonardo Magno Sampaio(leorock116), GNU GPL v2+
+    wesnoth/data/core/sounds/club.ogg
+    wesnoth/data/core/sounds/staff-miss.ogg
+    wesnoth/data/core/sounds/staff.ogg
+
+Egoboo, GNU GPL v2+
+    wesnoth/data/core/sounds/dagger-swish.wav
+    wesnoth/data/core/sounds/open-chest.wav
+
+J.W. Bjerk(Eleazar), GNU GPL v2+
+    wesnoth/data/core/sounds/fanfare-short.wav
+
+Richard Kettering(Jetrel), GNU GPL v2+
+    wesnoth/data/core/sounds/magic-holy-1.ogg
+    wesnoth/data/core/sounds/magic-holy-miss-3.ogg
+    wesnoth/data/core/sounds/magic-holy-miss-4.ogg
+
+unknown;Lari Nieminen(zookeeper), GNU GPL v2+
+    wesnoth/sounds/arrive.wav
+    wesnoth/sounds/leave.wav
+    wesnoth/sounds/receive.wav
+
+Argentum Age, CC BY-SA 4.0
+    wesnoth/sounds/button.wav
+    wesnoth/sounds/contract.wav
+    wesnoth/sounds/expand.wav
+    wesnoth/sounds/select.wav

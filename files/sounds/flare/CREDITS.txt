@@ -1,0 +1,88 @@
+Flare: Empyrean Campaign: a sound pack for Senshi
+
+Recordings by Brandon Karratti, Justin Jacobs, Clint Bellanger and the Flare team
+Licence: CC BY-SA 3.0
+https://flarerpg.org
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/flare.txt
+
+The recordings used
+
+Sound Effects Artist - [Iwan "qubodup" Gabovitch](http://opengameart.org/users/qubodup), CC BY-SA 3.0, http://opengameart.org/content/door-open-door-close
+    flare-game/mods/fantasycore/soundfx/door_open.ogg
+
+the Flare team, CC BY-SA 3.0
+    flare-game/mods/fantasycore/soundfx/environment/stone_open.ogg
+    flare-game/mods/fantasycore/soundfx/melee_attack.ogg
+    flare-game/mods/fantasycore/soundfx/melee_attack_2.ogg
+    flare-game/mods/fantasycore/soundfx/melee_attack_3.ogg
+    flare-game/mods/fantasycore/soundfx/no_mana.ogg
+    flare-game/mods/fantasycore/soundfx/powers/potion.ogg
+    flare-game/mods/fantasycore/soundfx/steps/step_cloth3.ogg
+    flare-game/mods/fantasycore/soundfx/steps/step_cloth4.ogg
+    flare-game/mods/fantasycore/soundfx/steps/step_leather2.ogg
+    flare-game/mods/fantasycore/soundfx/steps/step_leather4.ogg
+    flare-game/mods/fantasycore/soundfx/steps/step_metal3.ogg
+    flare-game/mods/fantasycore/soundfx/widget_activate.ogg
+
+Sound Effects Artist - spookymodem, CC BY-SA 3.0, http://opengameart.org/content/magic-smite
+    flare-game/mods/fantasycore/soundfx/environment/teleporter.ogg
+
+Sound Effects Artist - [Iwan "qubodup" Gabovitch](http://opengameart.org/users/qubodup), CC BY-SA 3.0, http://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes
+    flare-game/mods/fantasycore/soundfx/flying_loot.ogg
+
+Sound Effects Artist - Cori Samuel, CC BY-SA 3.0, http://www.pdsounds.org/sounds/old_book
+    flare-game/mods/fantasycore/soundfx/inventory/inventory_book.ogg
+
+Sound Effects Artist - artisticdude, CC BY-SA 3.0, http://opengameart.org/content/inventory-sound-effects
+    flare-game/mods/fantasycore/soundfx/inventory/inventory_cloth.ogg
+    flare-game/mods/fantasycore/soundfx/inventory/inventory_coins.ogg
+    flare-game/mods/fantasycore/soundfx/inventory/inventory_gem.ogg
+    flare-game/mods/fantasycore/soundfx/inventory/inventory_leather.ogg
+    flare-game/mods/fantasycore/soundfx/inventory/inventory_metal.ogg
+    flare-game/mods/fantasycore/soundfx/inventory/inventory_page.ogg
+
+Sound Effects Artist - Michel Baradari, CC BY-SA 3.0, http://opengameart.org/content/3-item-sounds
+    flare-game/mods/fantasycore/soundfx/inventory/inventory_heavy.ogg
+    flare-game/mods/fantasycore/soundfx/inventory/inventory_maille.ogg
+    flare-game/mods/fantasycore/soundfx/inventory/inventory_object.ogg
+
+Sound Effects Artist - Stephan, CC BY-SA 3.0, http://www.pdsounds.org/sounds/water_bubbles_chortling
+    flare-game/mods/fantasycore/soundfx/inventory/inventory_potion.ogg
+
+Sound Effects Artist - Mike Koenig, CC BY-SA 3.0, http://soundbible.com/605-Wood-Whack.html
+    flare-game/mods/fantasycore/soundfx/inventory/inventory_wood.ogg
+
+Sound Effects Artist - [Brandon Morris (Augmentality)](http://www.youtube.com/brandon75689), CC BY-SA 3.0
+    flare-game/mods/fantasycore/soundfx/level_up.ogg
+
+Sound Effects Artist - [Iwan "qubodup" Gabovitch](http://opengameart.org/users/qubodup), CC BY-SA 3.0, http://opengameart.org/content/wood-wobbling-rattling
+    flare-game/mods/fantasycore/soundfx/powers/arrow_wall.ogg
+
+Sound Effects Artist - [Brandon Morris (Augmentality)](http://www.youtube.com/brandon75689), CC BY-SA 3.0, http://opengameart.org/content/osare-10-sound-pack
+    flare-game/mods/fantasycore/soundfx/powers/block.ogg
+    flare-game/mods/fantasycore/soundfx/powers/shield.ogg
+
+Sound Effects Artist - [Bart K](http://www.opengameart.org), CC BY-SA 3.0, http://opengameart.org/content/ice-spells
+    flare-game/mods/fantasycore/soundfx/powers/freeze.ogg
+
+Sound Effects Artist - [remaxim](http://opengameart.org/users/remaxim), CC BY-SA 3.0
+    flare-game/mods/fantasycore/soundfx/powers/heal.ogg
+
+Sound Effects Artist - [Iwan "qubodup" Gabovitch](http://opengameart.org/users/qubodup), CC BY-SA 3.0, http://opengameart.org/content/arrow-hit-twang
+    flare-game/mods/fantasycore/soundfx/powers/shoot.ogg
+
+Sound Effects Artist - [Brandon Morris (Augmentality)](http://www.youtube.com/brandon75689), CC BY-SA 3.0, http://opengameart.org/content/spell-sounds
+    flare-game/mods/fantasycore/soundfx/powers/teleport.ogg
+
+Sound Effects Artist - Mike Koenig, CC BY-SA 3.0, http://soundbible.com/911-Footsteps.html
+    flare-game/mods/fantasycore/soundfx/steps/step_echo1.ogg
+
+Sound Effects Artist - Mike Koenig, CC BY-SA 3.0
+    flare-game/mods/fantasycore/soundfx/steps/step_echo2.ogg
+    flare-game/mods/fantasycore/soundfx/steps/step_echo3.ogg
+
+Sound Effects Artist - Stephan, CC BY-SA 3.0, http://www.pdsounds.org/sounds/creaky_wooden_casket
+    flare-game/mods/fantasycore/soundfx/wood_open.ogg

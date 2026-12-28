@@ -1,0 +1,86 @@
+Longship: a sound pack for Senshi
+
+Recordings by Versilian Studios (VCSL, VSCO 2), rubberduck, artisticdude, StarNinjas, Ben Jaszczak and Brian Nelson
+Licence: CC0
+https://github.com/sgossner/VSCO-2-CE
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/norse.txt
+
+The recordings used
+
+Versilian Studios LLC and contributors, CC0, https://github.com/sgossner/VCSL
+    VCSL/Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_A#2_v2_RR1.wav
+    VCSL/Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_A#3_v2_RR1.wav
+    VCSL/Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_A#3_v3_RR1.wav
+    VCSL/Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_A#4_v2_RR1.wav
+    VCSL/Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_D2_v2_RR1.wav
+    VCSL/Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_D3_v2_RR1.wav
+    VCSL/Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_D3_v3_RR1.wav
+    VCSL/Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_D4_v2_RR1.wav
+    VCSL/Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_D4_v3_RR1.wav
+    VCSL/Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_D5_v2_RR1.wav
+    VCSL/Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_E3_v3_RR1.wav
+    VCSL/Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_E4_v2_RR1.wav
+    VCSL/Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hand_rr1_Sum.wav
+    VCSL/Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v2_rr1_Sum.wav
+    VCSL/Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v2_rr2_Sum.wav
+    VCSL/Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v3_rr1_Sum.wav
+    VCSL/Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v2_rr1_Sum.wav
+    VCSL/Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v2_rr2_Sum.wav
+    VCSL/Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v3_rr1_Sum.wav
+    VCSL/Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v3_rr2_Sum.wav
+    VCSL/Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hand_v1_rr1_Sum.wav
+    VCSL/Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v2_rr1_Sum.wav
+    VCSL/Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v2_rr2_Sum.wav
+    VCSL/Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v3_rr1_Sum.wav
+    VCSL/Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v3_rr2_Sum.wav
+    VCSL/Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hit_v2_rr1_Sum.wav
+    VCSL/Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hit_v2_rr2_Sum.wav
+
+Versilian Studios LLC, CC0, https://github.com/sgossner/VSCO-2-CE
+    VSCO-2-CE/Brass/F Horn/stac/MOHorn_stac_D2_v2_rr1.wav
+    VSCO-2-CE/Brass/F Horn/sus/MOHorn_sus_A2_v2_1.wav
+    VSCO-2-CE/Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav
+    VSCO-2-CE/Brass/F Horn/sus/MOHorn_sus_D2_v2_1.wav
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+    metalwood/door_open_01.ogg
+    metalwood/metal_hit_01.ogg
+    metalwood/metal_hit_04.ogg
+    metalwood/metal_hit_05.ogg
+    metalwood/wood_close_02.ogg
+    metalwood/wood_hit_05.ogg
+    metalwood/wood_hit_06.ogg
+    metalwood/wood_hit_07.ogg
+    metalwood/wood_hit_09.ogg
+    metalwood/wood_misc_05.ogg
+    metalwood/wood_slam_02.ogg
+    metalwood/wood_slam_03.ogg
+    metalwood/wood_slam_04.ogg
+    metalwood/wood_squeak_01.ogg
+
+rubberduck, CC0, https://opengameart.org/content/80-cc0-rpg-sfx
+    rpg80/book_01.ogg
+    rpg80/item_coins_04.ogg
+    rpg80/item_gem_02.ogg
+    rpg80/item_gem_03.ogg
+    rpg80/item_wood_03.ogg
+
+artisticdude, CC0, https://opengameart.org/content/rpg-sound-pack
+    rpgpack/RPG Sound Pack/inventory/cloth-heavy.wav
+    rpgpack/RPG Sound Pack/inventory/cloth.wav
+    rpgpack/RPG Sound Pack/inventory/metal-ringing.wav
+    rpgpack/RPG Sound Pack/inventory/metal-small1.wav
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-sfx-2
+    sfx100b/sfx100v2_loop_water_01.ogg
+    sfx100b/sfx100v2_wood_03.ogg
+
+artisticdude, CC0, https://opengameart.org/content/swishes-sound-pack
+    swishes/swishes/swish-1.wav
+    swishes/swishes/swish-7.wav
+
+StarNinjas, CC0, https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes
+    sword2/sword_clash.10.ogg

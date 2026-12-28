@@ -1,0 +1,72 @@
+Luanti: a sound pack for Senshi
+
+Recordings by The Luanti (Minetest Game) contributors and the Freesound authors they name
+Licence: CC BY-SA 3.0, CC BY 3.0 and CC0
+https://www.luanti.org
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/luanti.txt
+
+The recordings used
+
+see the file named, CC0, CC BY-3.0, https://github.com/luanti-org/minetest_game/blob/master/mods/carts/license.txt
+    minetest_game/mods/carts/sounds/carts_cart_moving.1.ogg
+
+cmusounddesign, Tomlija, lsprice, sonictechtonic, yadronoff, HerbertBoland, AGFX, CC BY-SA 3.0, CC BY 3.0, https://github.com/luanti-org/minetest_game/blob/master/mods/default/license.txt
+    minetest_game/mods/default/sounds/default_break_glass.2.ogg
+    minetest_game/mods/default/sounds/default_chest_close.ogg
+    minetest_game/mods/default/sounds/default_chest_open.ogg
+    minetest_game/mods/default/sounds/default_cool_lava.2.ogg
+    minetest_game/mods/default/sounds/default_dig_choppy.1.ogg
+    minetest_game/mods/default/sounds/default_dig_choppy.2.ogg
+    minetest_game/mods/default/sounds/default_dig_cracky.1.ogg
+    minetest_game/mods/default/sounds/default_dig_cracky.2.ogg
+    minetest_game/mods/default/sounds/default_dig_cracky.3.ogg
+    minetest_game/mods/default/sounds/default_dig_dig_immediate.ogg
+    minetest_game/mods/default/sounds/default_dig_oddly_breakable_by_hand.ogg
+    minetest_game/mods/default/sounds/default_dig_snappy.ogg
+    minetest_game/mods/default/sounds/default_dirt_footstep.2.ogg
+    minetest_game/mods/default/sounds/default_dug_node.1.ogg
+    minetest_game/mods/default/sounds/default_dug_node.2.ogg
+    minetest_game/mods/default/sounds/default_glass_footstep.ogg
+    minetest_game/mods/default/sounds/default_grass_footstep.1.ogg
+    minetest_game/mods/default/sounds/default_grass_footstep.2.ogg
+    minetest_game/mods/default/sounds/default_gravel_dug.1.ogg
+    minetest_game/mods/default/sounds/default_hard_footstep.3.ogg
+    minetest_game/mods/default/sounds/default_item_smoke.ogg
+    minetest_game/mods/default/sounds/default_metal_footstep.2.ogg
+    minetest_game/mods/default/sounds/default_metal_footstep.3.ogg
+    minetest_game/mods/default/sounds/default_place_node.2.ogg
+    minetest_game/mods/default/sounds/default_place_node.3.ogg
+    minetest_game/mods/default/sounds/default_place_node_hard.1.ogg
+    minetest_game/mods/default/sounds/default_place_node_hard.2.ogg
+    minetest_game/mods/default/sounds/default_sand_footstep.1.ogg
+    minetest_game/mods/default/sounds/default_snow_footstep.2.ogg
+    minetest_game/mods/default/sounds/default_snow_footstep.5.ogg
+    minetest_game/mods/default/sounds/default_tool_breaks.2.ogg
+    minetest_game/mods/default/sounds/default_wood_footstep.1.ogg
+    minetest_game/mods/default/sounds/default_wood_footstep.2.ogg
+    minetest_game/mods/default/sounds/player_damage.ogg
+
+Fernando Zapata, celeron55, PilzAdam, BlockMen, sofar, red-001, paramat, PenguinDad, CGEffex, bennstir, BarkersPinhead, rivernile7, HazMatt, CC BY-SA 3.0, CC BY-SA 4.0, CC BY 3.0, https://github.com/luanti-org/minetest_game/blob/master/mods/doors/license.txt
+    minetest_game/mods/doors/sounds/doors_door_open.ogg
+    minetest_game/mods/doors/sounds/doors_glass_door_close.ogg
+    minetest_game/mods/doors/sounds/doors_glass_door_open.ogg
+    minetest_game/mods/doors/sounds/doors_steel_door_close.ogg
+    minetest_game/mods/doors/sounds/doors_steel_door_open.ogg
+
+Yuval, CC0, https://github.com/luanti-org/minetest_game/blob/master/mods/env_sounds/license.txt
+    minetest_game/mods/env_sounds/sounds/env_sounds_water.1.ogg
+    minetest_game/mods/env_sounds/sounds/env_sounds_water.4.ogg
+
+Perttu Ahola, Muadtralk, Gambit, dobroide, Dynamicell, Benboncan, CC BY-SA 3.0, CC BY 3.0, https://github.com/luanti-org/minetest_game/blob/master/mods/fire/license.txt
+    minetest_game/mods/fire/sounds/fire_extinguish_flame.1.ogg
+    minetest_game/mods/fire/sounds/fire_flint_and_steel.ogg
+
+BlockMen, ShadowNinja, Wuzzy, sofar, paramat, CC BY-SA 3.0, https://github.com/luanti-org/minetest_game/blob/master/mods/tnt/license.txt
+    minetest_game/mods/tnt/sounds/tnt_explode.ogg
+
+xyz, Gambit, paramat, TumeniNodes, CC BY-SA 3.0, https://github.com/luanti-org/minetest_game/blob/master/mods/xpanes/license.txt
+    minetest_game/mods/xpanes/sounds/xpanes_steel_bar_door_close.ogg
+    minetest_game/mods/xpanes/sounds/xpanes_steel_bar_door_open.ogg

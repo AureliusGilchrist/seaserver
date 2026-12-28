@@ -1,0 +1,734 @@
+The app's own sounds, for Senshi
+
+Real recordings under open licences, each by the people named below. Changed for Senshi: cut to length, some tuned or layered,
+levelled, stored as Ogg Vorbis. What each sound is made of: senshi-unreal/Scripts/open-sounds/app.
+
+The recordings used, and who made them:
+
+Skimel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Heavy_metal_gallop_on_bass_with_a_pick.ogg
+    com/bass2.ogg
+
+RiverCO, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:AcousticShuffle.ogg
+    com/blues2.ogg
+
+Work With Sounds / Werstas, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WWS_Bonfireburning.ogg
+    com/bonfire.ogg
+
+日: Jnn, CC BY 2.1 jp, https://commons.wikimedia.org/wiki/File:Bonsyou5599.ogg
+    com/bonsho.ogg
+
+stephan, Public domain, https://commons.wikimedia.org/wiki/File:Book_paper_pages_assorted.ogg
+    com/bookpages.ogg
+
+KTerPalmers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Booming_Thunder_2023-10-09_2-07-34_am.ogg
+    com/boomthunder.ogg
+
+BambooBeast, Public domain, https://commons.wikimedia.org/wiki/File:SingingBowl1.ogg
+    com/bowl2.ogg
+
+Sgt. Codie Lynn Williams, U.S. Marine Corps, Public domain, https://commons.wikimedia.org/wiki/File:Assembly_bugle_call.ogg
+    com/bugle1.ogg
+
+aradlaw, Public domain, https://commons.wikimedia.org/wiki/File:High_school_cafeteria.ogg
+    com/cafeteria.ogg
+
+Work With Sounds / Werstas, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WWS_CashregisteratWolkoffHouseMuseum.ogg
+    com/cashregister.ogg
+
+Work With Sounds / La Fonderie, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WWS_Chalk.ogg
+    com/chalk.ogg
+
+rcrossley, Public domain, https://commons.wikimedia.org/wiki/File:Ambient_classroom_mono.ogg
+    com/classroom.ogg
+
+Work With Sounds / Technical Museum of Slovenia, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WWS_Wallclockwithweightticking.ogg
+    com/clocktick.ogg
+
+Work With Sounds / Technical Museum of Slovenia, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WWS_Wallclockwithweightwinding.ogg
+    com/clockwind.ogg
+
+Delorean76, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Very_close_thunder_cracks.flac
+    com/closethunder.flac
+
+Mike Beer, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ji%C5%BE%C3%A1k_bic%C3%ADII.ogg
+    com/drums1.ogg
+
+stephan, Public domain, https://commons.wikimedia.org/wiki/File:Elevator_door_closing.ogg
+    com/elevatordoor.ogg
+
+Stephan, Public domain, https://commons.wikimedia.org/wiki/File:Fireworks.ogg
+    com/fireworks.ogg
+
+Work With Sounds / Torsten Nilsson, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WWS_MacintoshSE30startandformatafloppydisk.ogg
+    com/floppy.ogg
+
+ezwa, Public domain, https://commons.wikimedia.org/wiki/File:Frying_fries_going_in_and_out_of_oil.ogg
+    com/frying.ogg
+
+unknown, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sound_of_Wind_chime_in_slight_breeze_include_daily_life_noises.ogg
+    com/furin.ogg
+
+ERH, CC BY 3.0, https://commons.wikimedia.org/wiki/File:ERH_-_ghostly_voices_(cc-by)_(freesound).mp3
+    com/ghostvoices.mp3
+
+Include.aliment, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Electric_guitar_lick_in_the_style_of_Chuck_Berry.wav
+    com/guitar1.wav
+
+United States Marine Chamber Orchestra, conducted by Jason K. Fettig, with Karen Grimsey, harp (Claude Debussy, Danse sacrée), Public domain, https://commons.wikimedia.org/wiki/File:Danse_Sacr%C3%A9e.ogg
+    com/harpsolo.ogg
+
+unknown, CC BY 2.1 jp, https://commons.wikimedia.org/wiki/File:Higurashi_06c5856.ogg
+    com/higurashi1.ogg
+
+derivative work: Torsodog ( talk ) Shikanotoone.ogg : Araki Kodō III (1879–1935), Public domain, https://commons.wikimedia.org/wiki/File:Shikanotoone_new.ogg
+    com/honkyoku.ogg
+
+Work With Sounds / Torsten Nilsson, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WWS_Horseshoesonstonepavedstreet.ogg
+    com/hooves.ogg
+
+Tvabutzku1234, CC0, https://commons.wikimedia.org/wiki/File:Howling_wind.ogg
+    com/howlwind.ogg
+
+PSsoundproject, CC0, https://commons.wikimedia.org/wiki/File:Woman_humming_a_nondescript_tune.wav
+    com/humming.wav
+
+starlite, Public domain, https://commons.wikimedia.org/wiki/File:Hurray.ogg
+    com/hurray.ogg
+
+Amada44, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Sound_of_cracking_ice.ogg
+    com/icecrack.ogg
+
+unknown, Public domain, https://commons.wikimedia.org/wiki/File:Roaring_1920s-_Isham_Jones%27_Rainbo_Orch._-_Japanese_Sandman,_1920.opus
+    com/jazz2.opus
+
+Work With Sounds / Konrad Gutkowski, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WWS_Whistlingkettle.ogg
+    com/kettle.ogg
+
+stephan, Public domain, https://commons.wikimedia.org/wiki/File:Douzen_kids_on_playground.ogg
+    com/kids.ogg
+
+Torsodog, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Koto_performance.ogg
+    com/koto.ogg
+
+ezwa, Public domain, https://commons.wikimedia.org/wiki/File:Laughter.ogg
+    com/laughter.ogg
+
+stephan, Public domain, https://commons.wikimedia.org/wiki/File:Soothing_jingling_little_bells_ambience.ogg
+    com/littlebells.ogg
+
+Collegium Vocale, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Anonymous_--_Prelude_(Magdalena_Tomsinska).ogg
+    com/lute1.ogg
+
+Torsodog, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Drums_and_flute_at_Sanja_Matsuri.ogg
+    com/matsuri.ogg
+
+Jeanot, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Felis_silvestris_catus.ogg
+    com/meow1.ogg
+
+ezwa, Public domain, https://commons.wikimedia.org/wiki/File:Dial_up_connection.ogg
+    com/modem.ogg
+
+stephan, Public domain, https://commons.wikimedia.org/wiki/File:Lullaby_wound_up_clock_guten_abend_gute_nacht.ogg
+    com/musicbox1.ogg
+
+starlite, Public domain, https://commons.wikimedia.org/wiki/File:Ohhh_ahhh.ogg
+    com/ohah.ogg
+
+gypsygirl, Public domain, https://commons.wikimedia.org/wiki/File:Pencil_scratchings.ogg
+    com/pencil.ogg
+
+Work With Sounds / Technical Museum of Slovenia, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WWS_Telephone8211ringing.ogg
+    com/phonering.ogg
+
+aldor, Public domain, https://commons.wikimedia.org/wiki/File:Ping_pong.ogg
+    com/pingpong.ogg
+
+Work With Sounds / Torsten Nilsson, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WWS_Polaroid1200iTakingapicture.ogg
+    com/polaroid.ogg
+
+unbekannt, tot seit über 70 Jahren, CC0, https://commons.wikimedia.org/wiki/File:Polyphon_-_Des_Sommers_letzte_Rose.ogg
+    com/polyphon1.ogg
+
+Insanejeff at English Wikipedia, Public domain, https://commons.wikimedia.org/wiki/File:Purr_(10_sec_loopable).ogg
+    com/purr.ogg
+
+bernhardleimbrock, Public domain, https://commons.wikimedia.org/wiki/File:Plattenknistern_record.ogg
+    com/recordcrackle.ogg
+
+ezwa, Public domain, https://commons.wikimedia.org/wiki/File:Old_school_bell_4.ogg
+    com/schoolbell1.ogg
+
+KOIKICHIGAI, CC BY 3.0, https://commons.wikimedia.org/wiki/File:%E4%B8%89%E5%91%B3%E7%B7%9A%E3%81%AE%E9%9F%B3%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA.ogg
+    com/shamisen.ogg
+
+stephan, Public domain, https://commons.wikimedia.org/wiki/File:Radio_short_wave_frequency.ogg
+    com/shortwave.ogg
+
+leonmire, Public domain, https://commons.wikimedia.org/wiki/File:Squeaky_door.ogg
+    com/squeakdoor.ogg
+
+Kj1595, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arrowhead_Stadium_crowd_noise.wav
+    com/stadium.wav
+
+Amada44, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sound_Effects_-_The_sound_of_a_small_stream.ogg
+    com/stream.ogg
+
+Fiver, der Hellseher, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Heavy_Rain_in_Summer.ogg
+    com/summerrain.ogg
+
+Work With Sounds / La Fonderie, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WWS_Super8MovieProjector8211Projection.ogg
+    com/super8.ogg
+
+English: Scott Harding's Taiko performed live by the Singapore Wind Symphony's Percussion , CC0, https://commons.wikimedia.org/wiki/File:02_Taiko2_(short).oga
+    com/taiko.oga
+
+Luis Alvaz, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Escala_de_Do_mayor_ascendente_en_un_piano_de_juguete_Schoenhut.wav
+    com/toypiano.wav
+
+Work With Sounds / Konrad Gutkowski, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WWS_Typewriter.ogg
+    com/typewriter.ogg
+
+The original uploader was まるたごっち at Japanese Wikipedia ., Public domain, https://commons.wikimedia.org/wiki/File:%E4%BA%AC%E6%80%A5VVVF.ogg
+    com/vvvf.ogg
+
+earthcalling, Public domain, https://commons.wikimedia.org/wiki/File:On_a_pebble_beach.ogg
+    com/wavespebble.ogg
+
+mnalis, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Small_sea_waves_at_rocky_beach.opus
+    com/wavesrock.opus
+
+Wikipit (Wikimedia Commons), Public domain, https://commons.wikimedia.org/wiki/File:Westminster-and-one-o-clock.ogg
+    com/westminster.ogg
+
+amether, CC BY 3.0, https://www.freesound.org/people/amether/sounds/189237/
+    esc/bonfire2.wav
+
+joedeshon, CC BY 3.0, https://www.freesound.org/people/joedeshon/sounds/127108/
+    esc/clock_grand.wav
+
+opticalnoise, CC BY 3.0, https://www.freesound.org/people/opticalnoise/sounds/201194/
+    esc/clock_old.wav
+
+Ryding, CC0, https://www.freesound.org/people/Ryding/sounds/94355/
+    esc/door_creak3.wav
+
+Swoboman87, CC0, https://www.freesound.org/people/Swoboman87/sounds/108451/
+    esc/glass_pour1.wav
+
+cliftonmcarlson, CC BY 3.0, https://www.freesound.org/people/cliftonmcarlson/sounds/251962/
+    esc/jet1.wav
+
+orginaljun, CC BY 3.0, https://www.freesound.org/people/orginaljun/sounds/153444/
+    esc/keys_fast.wav
+
+cemagar, CC BY 3.0, https://www.freesound.org/people/cemagar/sounds/120333/
+    esc/keys_laptop.wav
+
+aroth4, CC0, https://www.freesound.org/people/aroth4/sounds/133889/
+    esc/knock_wood.wav
+
+slag777, CC BY 3.0, https://www.freesound.org/people/slag777/sounds/167063/
+    esc/waves_close.wav
+
+inchadney, CC BY 3.0, https://www.freesound.org/people/inchadney/sounds/157204/
+    esc/wind_howl.wav
+
+klangfabrik, CC0, https://www.freesound.org/people/klangfabrik/sounds/117504/
+    esc/wind_winter.wav
+
+the LibreQuake contributors, BSD 3-Clause, https://github.com/lavenderdotpet/LibreQuake
+    games/LibreQuake/lq1/sound/ambience/fl_hum1.wav
+
+Anuken and the Mindustry contributors, GPL 3, https://github.com/Anuken/Mindustry
+    games/Mindustry/core/assets/sounds/movement/mechStepSmall.ogg
+    games/Mindustry/core/assets/sounds/movement/walkerStep.ogg
+    games/Mindustry/core/assets/sounds/movement/walkerStepSmall.ogg
+
+Sound Effects Artist - [Chris Castiglione (alienistcog)](http://www.freesound.org/people/alienistcog/), CC BY-SA 3.0, http://www.freesound.org/people/alienistcog/sounds/125781/
+    games/flare-game/mods/fantasycore/soundfx/environment/bird_twitter_loop.ogg
+
+the Flare team, CC BY-SA 3.0
+    games/flare-game/mods/fantasycore/soundfx/environment/open_fire.ogg
+    games/flare-game/mods/fantasycore/soundfx/environment/stone_open.ogg
+    games/flare-game/mods/fantasycore/soundfx/steps/step_cloth1.ogg
+    games/flare-game/mods/fantasycore/soundfx/steps/step_cloth2.ogg
+    games/flare-game/mods/fantasycore/soundfx/steps/step_cloth3.ogg
+    games/flare-game/mods/fantasycore/soundfx/steps/step_cloth4.ogg
+
+Sound Effects Artist - [Justin Jacobs (dorkster)](http://dorkster.github.io), CC BY-SA 3.0, http://opengameart.org/content/stone-stair-steps
+    games/flare-game/mods/fantasycore/soundfx/environment/stairs.ogg
+
+Sound Effects Artist - artisticdude, CC BY-SA 3.0, http://opengameart.org/content/inventory-sound-effects
+    games/flare-game/mods/fantasycore/soundfx/inventory/inventory_cloth.ogg
+    games/flare-game/mods/fantasycore/soundfx/inventory/inventory_page.ogg
+
+Sound Effects Artist - [Brandon Morris (Augmentality)](http://www.youtube.com/brandon75689), CC BY-SA 3.0, http://opengameart.org/content/osare-10-sound-pack
+    games/flare-game/mods/fantasycore/soundfx/powers/quake.ogg
+
+Sound Effects Artist - Mike Koenig, CC BY-SA 3.0, http://soundbible.com/911-Footsteps.html
+    games/flare-game/mods/fantasycore/soundfx/steps/step_echo1.ogg
+
+Sound Effects Artist - Mike Koenig, CC BY-SA 3.0
+    games/flare-game/mods/fantasycore/soundfx/steps/step_echo2.ogg
+    games/flare-game/mods/fantasycore/soundfx/steps/step_echo3.ogg
+
+cmusounddesign, Tomlija, lsprice, sonictechtonic, yadronoff, HerbertBoland, AGFX, CC BY-SA 3.0, CC BY 3.0, https://github.com/luanti-org/minetest_game/blob/master/mods/default/license.txt
+    games/minetest_game/mods/default/sounds/default_cool_lava.1.ogg
+    games/minetest_game/mods/default/sounds/default_cool_lava.3.ogg
+    games/minetest_game/mods/default/sounds/default_grass_footstep.1.ogg
+    games/minetest_game/mods/default/sounds/default_grass_footstep.2.ogg
+    games/minetest_game/mods/default/sounds/default_grass_footstep.3.ogg
+    games/minetest_game/mods/default/sounds/default_gravel_dig.1.ogg
+    games/minetest_game/mods/default/sounds/default_ice_dig.2.ogg
+    games/minetest_game/mods/default/sounds/default_ice_dig.3.ogg
+    games/minetest_game/mods/default/sounds/default_ice_dug.ogg
+    games/minetest_game/mods/default/sounds/default_ice_footstep.1.ogg
+    games/minetest_game/mods/default/sounds/default_ice_footstep.2.ogg
+    games/minetest_game/mods/default/sounds/default_ice_footstep.3.ogg
+    games/minetest_game/mods/default/sounds/default_sand_footstep.1.ogg
+    games/minetest_game/mods/default/sounds/default_sand_footstep.2.ogg
+    games/minetest_game/mods/default/sounds/default_sand_footstep.3.ogg
+    games/minetest_game/mods/default/sounds/default_snow_footstep.1.ogg
+    games/minetest_game/mods/default/sounds/default_snow_footstep.2.ogg
+    games/minetest_game/mods/default/sounds/default_snow_footstep.3.ogg
+    games/minetest_game/mods/default/sounds/default_water_footstep.1.ogg
+    games/minetest_game/mods/default/sounds/default_water_footstep.2.ogg
+    games/minetest_game/mods/default/sounds/default_water_footstep.3.ogg
+
+Fernando Zapata, celeron55, PilzAdam, BlockMen, sofar, red-001, paramat, PenguinDad, CGEffex, bennstir, BarkersPinhead, rivernile7, HazMatt, CC BY-SA 3.0, CC BY-SA 4.0, CC BY 3.0, https://github.com/luanti-org/minetest_game/blob/master/mods/doors/license.txt
+    games/minetest_game/mods/doors/sounds/doors_steel_door_open.ogg
+
+Perttu Ahola, Muadtralk, Gambit, dobroide, Dynamicell, Benboncan, CC BY-SA 3.0, CC BY 3.0, https://github.com/luanti-org/minetest_game/blob/master/mods/fire/license.txt
+    games/minetest_game/mods/fire/sounds/fire_extinguish_flame.1.ogg
+    games/minetest_game/mods/fire/sounds/fire_extinguish_flame.2.ogg
+    games/minetest_game/mods/fire/sounds/fire_flint_and_steel.ogg
+
+kyles, CC0-1.0, freesound.org
+    games/opensurge/samples/vibrate.wav
+
+Taken from source, CC-BY-4.0, https://freesound.org/people/geodylabs/sounds/122803/
+    games/space-station-14/Resources/Audio/Ambience/Objects/gas_hiss.ogg
+
+Modified from 'Video Game Squeak' by freesound user 'Breviceps'. The original audio was converted from WAV to OGG format, CC0-1.0, https://freesound.org/people/egomassive/sounds/536759/
+    games/space-station-14/Resources/Audio/Animals/frog_ribbit.ogg
+
+Mixed by iaada (GitHub) using material [https://freesound.org/people/el_boss/sounds/669921/] by el_boss (freesound.org) and [https://freesound.org/people/SiriusBizdness/sounds/565193/] by SiriusBizdness (freesound.org)., CC-BY-4.0, https://github.com/space-wizards/space-station-14/pull/45625
+    games/space-station-14/Resources/Audio/Construction/place_electronics_1.ogg
+    games/space-station-14/Resources/Audio/Construction/place_electronics_2.ogg
+
+By lsprice (freesound.org)., CC-BY-3.0, https://freesound.org/people/lsprice/sounds/88851/
+    games/space-station-14/Resources/Audio/Construction/place_glass_1.ogg
+
+By lsprice (freesound.org)., CC-BY-3.0, https://freesound.org/people/lsprice/sounds/88852/
+    games/space-station-14/Resources/Audio/Construction/place_glass_2.ogg
+
+By lsprice (freesound.org)., CC-BY-3.0, https://freesound.org/people/lsprice/sounds/88853/
+    games/space-station-14/Resources/Audio/Construction/place_glass_3.ogg
+
+Taken and modified from el1n freesound.org, CC-BY-SA-4.0, https://freesound.org/people/el1n/sounds/442746/
+    games/space-station-14/Resources/Audio/Effects/Footsteps/bells1.ogg
+
+Taken from tgstation, modified by mirrorcult, CC-BY-SA-3.0, https://github.com/tgstation/tgstation/commit/208edbc1b216c4bc2150eab59e864bc69398ba5b
+    games/space-station-14/Resources/Audio/Effects/Footsteps/catwalk1.ogg
+    games/space-station-14/Resources/Audio/Effects/Footsteps/catwalk3.ogg
+    games/space-station-14/Resources/Audio/Effects/Footsteps/catwalk4.ogg
+    games/space-station-14/Resources/Audio/Effects/Footsteps/catwalk5.ogg
+
+Made by philRacoIndie freesound.org, modified by brainfood1183 (github), CC0-1.0, https://freesound.org/people/philRacoIndie/sounds/512483/
+    games/space-station-14/Resources/Audio/Effects/Footsteps/largethud.ogg
+
+the bell of my schools church.wav" by fonografico https://freesound.org/s/636113/". Pitch variations created via edits by Sphiral., CC0-1.0, https://freesound.org/people/fonografico/sounds/636113/?
+    games/space-station-14/Resources/Audio/Effects/church_bell1.ogg
+
+Created by mattroks101 for Bee Station. cig_snuff converted to mono, CC-BY-SA-3.0, https://github.com/BeeStation/BeeStation-Hornet/pull/29
+    games/space-station-14/Resources/Audio/Effects/cig_light.ogg
+
+vgstation at c5edbfd7179288080f081e2b8ac2496b7e4455db, CC-BY-SA-3.0, https://github.com/vgstation-coders/vgstation13/tree/c5edbfd7179288080f081e2b8ac2496b7e4455db/sound/effects
+    games/space-station-14/Resources/Audio/Effects/explosion_small1.ogg
+    games/space-station-14/Resources/Audio/Effects/explosion_small2.ogg
+    games/space-station-14/Resources/Audio/Effects/explosion_small3.ogg
+    games/space-station-14/Resources/Audio/Effects/explosionfar.ogg
+    games/space-station-14/Resources/Audio/Effects/explosionsmallfar.ogg
+
+Baystation 12 at 23c0d851246ebbaeb0df647318ce9874da895d3d, CC-BY-SA-3.0, https://github.com/Baystation12/Baystation12
+    games/space-station-14/Resources/Audio/Effects/glass_crack1.ogg
+    games/space-station-14/Resources/Audio/Effects/glass_crack2.ogg
+    games/space-station-14/Resources/Audio/Effects/glass_crack3.ogg
+    games/space-station-14/Resources/Audio/Effects/glass_crack4.ogg
+
+CM-SS13 at 84dc482572649ae7c2264c71ea1fe9fd169e4774, CC-BY-SA-3.0, https://github.com/cmss13-devs/cmss13
+    games/space-station-14/Resources/Audio/Effects/window_shatter1.ogg
+
+Sampled from sfx created by Sorce, from freesound, CC0-1.0, https://freesound.org/people/sorce/sounds/425130
+    games/space-station-14/Resources/Audio/Items/Dice/coin1.ogg
+
+Taken from cable tie.wav by THE_bizniss on Freesound.org, CC-BY-3.0, https://freesound.org/people/THE_bizniss/sounds/39318/
+    games/space-station-14/Resources/Audio/Items/Handcuffs/ziptie_end.ogg
+
+Originally 'Pen Clicks and Writing on Paper' created by PDaefaul. Cut, spliced and converted by Krunklehorn., CC0-1.0, https://freesound.org/people/PDaefaul/sounds/631971/
+    games/space-station-14/Resources/Audio/Items/Paper/paper_scribble1.ogg
+    games/space-station-14/Resources/Audio/Items/Paper/paper_scribble3.ogg
+
+User volivieri on freesound.org. Modified by Velcroboy on github. Made mono by perryprog., CC-BY-4.0, https://freesound.org/people/volivieri/sounds/37190/
+    games/space-station-14/Resources/Audio/Items/bottle_clunk.ogg
+
+User volivieri on freesound.org. Modified by Velcroboy on github. Silence trimmed + made mono by perryprog., CC-BY-4.0, https://freesound.org/people/volivieri/sounds/37190/
+    games/space-station-14/Resources/Audio/Items/bottle_clunk_2.ogg
+
+Created by SamKolber, shortened and converted to OGG and mono, CC-BY-SA-3.0, https://freesound.org/people/SamKolber/sounds/210022/
+    games/space-station-14/Resources/Audio/Items/desk_bell_ring.ogg
+
+Created by dslrguide, converted to ogg and mono by Themias, CC0-1.0, https://freesound.org/people/dslrguide/sounds/321484
+    games/space-station-14/Resources/Audio/Items/pen_click.ogg
+
+From eris/bay at commit 789ed19064ac42376d2355192cd1069a45a310f1, modified by mirrorcult to be shorter and match airlock timings, CC-BY-SA-3.0, https://github.com/discordia-space/CEV-Eris/commit/789ed19064ac42376d2355192cd1069a45a310f1
+    games/space-station-14/Resources/Audio/Machines/airlock_close.ogg
+
+/tg/station, CC-BY-SA-3.0, https://github.com/tgstation/tgstation/tree/5f5002b21253354c20ea224be3f604d79299b37e/sound/machines
+    games/space-station-14/Resources/Audio/Machines/airlock_open.ogg
+
+fireball.ogg" by /tg/station, CC-BY-SA-3.0, https://github.com/tgstation/tgstation/commit/906fb0682bab6a0975b45036001c54f021f58ae7
+    games/space-station-14/Resources/Audio/Magic/fireball.ogg
+
+Taken from freesound, edited by ketufaispikinut(GitHub), CC-BY-4.0, https://freesound.org/people/thecheeseman/sounds/51360/
+    games/space-station-14/Resources/Audio/Misc/camera_snap.ogg
+
+Taken from TG station, CC-BY-SA-3.0, https://github.com/phil235/-tg-station/blob/c80f22bf524a900ca484011f1bea55a2c182ac53/sound/items/zip.ogg
+    games/space-station-14/Resources/Audio/Misc/zip.ogg
+
+Made by nicoproson on freesound.org. The three files were cropped out of the source file and re-encoded to Ogg Vorbis., CC0-1.0, https://freesound.org/people/nicoproson/sounds/631406/
+    games/space-station-14/Resources/Audio/Voice/Diona/diona_rustle1.ogg
+    games/space-station-14/Resources/Audio/Voice/Diona/diona_rustle2.ogg
+    games/space-station-14/Resources/Audio/Voice/Diona/diona_rustle3.ogg
+
+Taken from https://freesound.org/people/Godowan/sounds/240476/, CC0-1.0, https://freesound.org/people/Godowan/sounds/240476/
+    games/space-station-14/Resources/Audio/Voice/Moth/moth_flap.ogg
+
+Recorded and mixed by DarkIcedCoffe (Discord), CC-BY-SA-4.0, https://github.com/space-wizards/space-station-14/pull/36867
+    games/space-station-14/Resources/Audio/Voice/Xenoborg/xenoborg_twobeep.ogg
+
+Grappling hook by 16bitstudios. Converted to .OGG and MONO by metalgearsloth, CC0-1.0, https://freesound.org/people/16bitstudios/sounds/541975/
+    games/space-station-14/Resources/Audio/Weapons/Guns/Gunshots/harpoon.ogg
+
+Taken from CEV-Eris, modified by Carrionamita, CC-BY-SA-3.0, https://github.com/discordia-space/CEV-Eris/blob/01f7518e0f8177734a6579aba2bbf76024aa96c4/sound/weapons
+    games/space-station-14/Resources/Audio/Weapons/Guns/Gunshots/mosin.ogg
+
+Taken from CEV-Eris, CC-BY-SA-3.0, https://github.com/discordia-space/CEV-Eris/blob/01f7518e0f8177734a6579aba2bbf76024aa96c4
+    games/space-station-14/Resources/Audio/Weapons/Guns/Misc/revolver_spin.ogg
+
+Taken from CM-SS13, CC-BY-SA-3.0, https://github.com/cmss13-devs/cmss13/tree/0535055a7abcd3016123f2be2cd3db428c122dac/sound/bullets
+    games/space-station-14/Resources/Audio/Weapons/Guns/Miss/bullet_miss1.ogg
+    games/space-station-14/Resources/Audio/Weapons/Guns/Miss/bullet_miss3.ogg
+
+Taken from Ryan Conway on freesound.org, CC-BY-3.0, https://freesound.org/people/ryanconway/sounds/260739/
+    games/space-station-14/Resources/Audio/Weapons/boxingpunch1.ogg
+    games/space-station-14/Resources/Audio/Weapons/boxingpunch2.ogg
+
+Taken from tgstation, CC-BY-SA-3.0, https://github.com/tgstation/tgstation/blob/5d264fbea0124e5af511af3fed24203e196d108b/sound/items/dodgeball.ogg
+    games/space-station-14/Resources/Audio/Weapons/dodgeball.ogg
+
+User tosha73 on freesound.org, CC0-1.0, https://freesound.org/people/tosha73/sounds/509902/
+    games/space-station-14/Resources/Audio/Weapons/reel.ogg
+
+Nexuiz, GNU General Public License 2.0 or later, Nexuiz GPLed Data
+    games/ufoai/base/sound/ambience/lights_loop.ogg
+    games/ufoai/base/sound/ambience/radiomessage.ogg
+
+Christian "Crystan" Hoffmann, Creative Commons Attribution-Share Alike 3.0
+    games/ufoai/base/sound/ambience/tv_static.ogg
+    games/ufoai/base/sound/footsteps/water_in.ogg
+    games/ufoai/base/sound/impact/water-impact.ogg
+    games/ufoai/base/sound/ui/click2.ogg
+    games/ufoai/base/sound/ui/click3.ogg
+    games/ufoai/base/sound/ui/click4.ogg
+    games/ufoai/base/sound/weapons/bullet-gauss.ogg
+    games/ufoai/base/sound/weapons/bullet-sniper.ogg
+    games/ufoai/base/sound/weapons/flamer-small.ogg
+    games/ufoai/base/sound/weapons/grenade-bounce.ogg
+    games/ufoai/base/sound/weapons/rocket-human.ogg
+
+Martin Gerhardy, GNU General Public License 2.0 or later, http://www.pdsounds.org/sounds/squeaky_door
+    games/ufoai/base/sound/doors/creak_low_short.ogg
+
+Gren, Creative Commons Attribution-Share Alike 3.0 Unported, Created on NN-19 sampler
+    games/ufoai/base/sound/misc/breakelectric01.ogg
+    games/ufoai/base/sound/misc/breakelectric03.ogg
+
+(hackerb9);(dalas), CC BY-SA 4.0
+    games/wesnoth/data/campaigns/Eastern_Invasion/sounds/wind.ogg
+
+(Artninja);(dalas), CC BY-SA 4.0
+    games/wesnoth/data/campaigns/Heir_To_The_Throne/sounds/golem-crush.wav
+
+(pawsound), CC0
+    games/wesnoth/data/campaigns/The_Deceivers_Gambit/sounds/door-close.wav
+
+Richard Kettering(Jetrel);Lari Nieminen(zookeeper), GNU GPL v2+
+    games/wesnoth/data/core/sounds/bat-flapping.wav
+
+Lari Nieminen(zookeeper), GNU GPL v2+
+    games/wesnoth/data/core/sounds/claws.ogg
+    games/wesnoth/data/core/sounds/flame-big-miss.ogg
+    games/wesnoth/data/core/sounds/flame-big.ogg
+    games/wesnoth/data/core/sounds/ink.ogg
+    games/wesnoth/data/core/sounds/torch-miss.ogg
+
+Scott Klempner, GNU GPL v2+
+    games/wesnoth/data/core/sounds/rumble.ogg
+
+the Widelands Development Team, GPL 2+, https://github.com/widelands/widelands
+    games/widelands/data/sound/empire/beerbubble_00.ogg
+
+Versilian Studios LLC and contributors, CC0, https://github.com/sgossner/VCSL
+    inst/VCSL/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A2_rr1.wav
+    inst/VCSL/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#3_rr1.wav
+    inst/VCSL/Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_D5_v2_RR1.wav
+    inst/VCSL/Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_F#4_v2_RR1.wav
+    inst/VCSL/Chordophones/Composite Chordophones/Strumstick/Finger/Strumstick_Finger_Str2_Main_D3_vl2_rr1.wav
+    inst/VCSL/Chordophones/Composite Chordophones/Strumstick/Finger/Strumstick_Finger_Str3_Main_G3_vl1_rr1.wav
+    inst/VCSL/Chordophones/Zithers/Dan Tranh/FX/FX_05c.wav
+    inst/VCSL/Chordophones/Zithers/Dan Tranh/FX/FX_30.wav
+    inst/VCSL/Chordophones/Zithers/Dan Tranh/Normal/B4_ff_1.wav
+    inst/VCSL/Chordophones/Zithers/Dan Tranh/Normal/G#4_ff_1.wav
+    inst/VCSL/Chordophones/Zithers/Grand Piano, Kawai - Legacy/Sustains/GrandPno_Main_Sus_C2_v2_rr1.wav
+    inst/VCSL/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Fast/glass1_D#4_Fast_1_main.wav
+    inst/VCSL/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Fast/glass2_F#4_Fast_1_Main.wav
+    inst/VCSL/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Fast/glass3_A#4_Fast_1_Main.wav
+    inst/VCSL/Idiophones/Friction Idiophones/Wine Glasses/Sustains/Fast/glass4_D5_Fast_1_Main.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Bell Tree/Stroke/BellTree_Stroke_1_Mid.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Bell Tree/Stroke/BellTree_Stroke_3_Mid.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Bell Tree/Stroke/BellTree_Stroke_6_Mid.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Cajon/Cajon_hit2_pp_rr1.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Cajon/Cajon_hit2_pp_rr2.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Claps/SoloClap_vl1.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Claps/SoloClap_vl2.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Glockenspiel/glock_soft_C7_03.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Glockenspiel/glock_soft_G6_01.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Guiro/Guiro_Fast_rr1_Mid.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Hand Chimes/sus_A#5_r01_main.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Hand Chimes/sus_A4_r01_main.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Hand Chimes/sus_C5_r01_main.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Hand Chimes/sus_D5_r01_main.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Hand Chimes/sus_E5_r01_main.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Mark Trees/Legacy/windchimes_asc1.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Mark Trees/Legacy/windchimes_fastAsc1.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Mark Trees/Legacy/windchimes_random.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Mark Trees/Legacy/windchimes_slowAsc1.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Ratchet/Ratchet1_Crank_rr1_Mid.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Ratchet/Ratchet1_Fast_rr1_Mid.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Ratchet/Ratchet1_Slow_rr1_Mid.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Ratchet/Ratchet2_Fast_rr1_Mid.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Ratchet/Ratchet2_Slow_rr1_Mid.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_cresc_1.5s.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_cresc_2s.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_hit_f1.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_hit_fff1.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Roll_v3_rr1_Mid.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Tubular Bells 1/chimes_A#3_ff_rr1.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Tubular Bells 1/chimes_C4_ff_rr2.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Vibraphone/Bowed/Vibes_bowed_A4_rr1_Main.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Vibraphone/Bowed/Vibes_bowed_E5_rr1_Main.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_A4_v1_rr1_Main.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_C5_v1_rr1_Main.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Vibraphone/Soft Mallets/Vibes_soft_F4_v1_rr1_Main.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Woodblock/wood_click_pp_rr1.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Woodblock/wood_click_pp_rr2.wav
+    inst/VCSL/Idiophones/Struck Idiophones/Woodblock/wood_click_pp_rr3.wav
+    inst/VCSL/Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v5_rr1_Sum.wav
+    inst/VCSL/Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v3_rr1_Sum.wav
+
+Versilian Studios LLC, CC0, https://github.com/sgossner/VSCO-2-CE
+    inst/VSCO-2-CE/Miscellania Raw/Misc 2/sleighbell1_hit_quiet.wav
+    inst/VSCO-2-CE/Miscellania Raw/Misc 2/sleighbell2_hit_1.wav
+    inst/VSCO-2-CE/VSCO 1 Percussion/varMetal/various/bell_tree_scrape1.wav
+    inst/VSCO-2-CE/VSCO 1 Percussion/varMetal/various/bell_tree_scrape2.wav
+    inst/VSCO-2-CE/VSCO 1 Percussion/varMetal/various/bell_tree_scrape3.wav
+
+rubberduck, CC0, https://opengameart.org/content/25-cc0-bang-firework-sfx
+    oga/bang/cannon_02.ogg
+    oga/bang/cannon_03.ogg
+    oga/bang/fw_01.ogg
+    oga/bang/fw_03.ogg
+    oga/bang/fw_05.ogg
+
+rubberduck, CC0, https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+    oga/breaking/bfh1_falling_03.ogg
+    oga/breaking/bfh1_glass_breaking_02.ogg
+    oga/breaking/bfh1_glass_breaking_04.ogg
+    oga/breaking/bfh1_glass_falling_02.ogg
+    oga/breaking/bfh1_glass_falling_03.ogg
+    oga/breaking/bfh1_glass_hit_01.ogg
+    oga/breaking/bfh1_glass_hit_02.ogg
+    oga/breaking/bfh1_metal_falling_02.ogg
+    oga/breaking/bfh1_metal_hit_02.ogg
+    oga/breaking/bfh1_metal_hit_03.ogg
+    oga/breaking/bfh1_misc_01.ogg
+    oga/breaking/bfh1_rock_breaking_01.ogg
+    oga/breaking/bfh1_rock_falling_01.ogg
+    oga/breaking/bfh1_rock_falling_02.ogg
+    oga/breaking/bfh1_rock_falling_04.ogg
+    oga/breaking/bfh1_rock_falling_05.ogg
+    oga/breaking/bfh1_rock_falling_08.ogg
+    oga/breaking/bfh1_wood_falling_01.ogg
+
+StarNinjas, CC0, https://opengameart.org/content/7-eating-crunches
+    oga/crunch/crunch.1.ogg
+    oga/crunch/crunch.3.ogg
+
+DailySounds (dailysounds.org), CC BY 4.0, https://opengameart.org/content/real-foley-sfx-20-recorded-sounds
+    oga/dailysounds/DailySounds_Real_Foley_SFX_CC-BY/WAV/DailySounds_Book_Pages_Flip.wav
+    oga/dailysounds/DailySounds_Real_Foley_SFX_CC-BY/WAV/DailySounds_Dice_Roll.wav
+    oga/dailysounds/DailySounds_Real_Foley_SFX_CC-BY/WAV/DailySounds_Door_Lock.wav
+    oga/dailysounds/DailySounds_Real_Foley_SFX_CC-BY/WAV/DailySounds_Lighter_Flick.wav
+    oga/dailysounds/DailySounds_Real_Foley_SFX_CC-BY/WAV/DailySounds_Mouth_Pop.wav
+    oga/dailysounds/DailySounds_Real_Foley_SFX_CC-BY/WAV/DailySounds_Stick_Snap.wav
+    oga/dailysounds/DailySounds_Real_Foley_SFX_CC-BY/WAV/DailySounds_Taser_Zap.wav
+
+Little Robot Sound Factory (www.littlerobotsoundfactory.com), CC BY 3.0, https://opengameart.org/content/horror-sound-effects-library
+    oga/horror/Horror Sound Library/Wav/Bloop Drip/Blood_Drip_00.wav
+    oga/horror/Horror Sound Library/Wav/Bloop Drip/Blood_Drip_02.wav
+    oga/horror/Horror Sound Library/Wav/Bloop Drip/Blood_Drip_03.wav
+    oga/horror/Horror Sound Library/Wav/Bloop Drip/Blood_Drip_04.wav
+    oga/horror/Horror Sound Library/Wav/Bloop Drip/Blood_Drip_05.wav
+    oga/horror/Horror Sound Library/Wav/Bloop Drip/Blood_Drip_08.wav
+    oga/horror/Horror Sound Library/Wav/Bloop Drip/Blood_Drip_09.wav
+    oga/horror/Horror Sound Library/Wav/Breath Scared/Breath_Scared_01.wav
+    oga/horror/Horror Sound Library/Wav/Breath Scared/Breath_Scared_04.wav
+
+Kenney (www.kenney.nl), CC0, https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips
+    oga/kenneycasino/Audio/card-fan-1.ogg
+    oga/kenneycasino/Audio/card-fan-2.ogg
+    oga/kenneycasino/Audio/card-place-1.ogg
+    oga/kenneycasino/Audio/card-place-2.ogg
+    oga/kenneycasino/Audio/card-slide-4.ogg
+    oga/kenneycasino/Audio/card-slide-6.ogg
+    oga/kenneycasino/Audio/cards-pack-open-1.ogg
+    oga/kenneycasino/Audio/cards-pack-open-2.ogg
+    oga/kenneycasino/Audio/chip-lay-1.ogg
+    oga/kenneycasino/Audio/chip-lay-2.ogg
+    oga/kenneycasino/Audio/chips-collide-1.ogg
+    oga/kenneycasino/Audio/chips-collide-2.ogg
+    oga/kenneycasino/Audio/chips-stack-1.ogg
+    oga/kenneycasino/Audio/chips-stack-2.ogg
+    oga/kenneycasino/Audio/chips-stack-3.ogg
+    oga/kenneycasino/Audio/die-throw-1.ogg
+    oga/kenneycasino/Audio/die-throw-3.ogg
+
+Ben Jaszczak and Brian Nelson, CC0, https://opengameart.org
+    oga/medieval1/Crossbow Lever Trigger.wav
+    oga/medieval1/Katana Sheath Fast.wav
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+    oga/metalwood/metal_close_01.ogg
+    oga/metalwood/metal_falling_02.ogg
+    oga/metalwood/metal_sheet_03.ogg
+    oga/metalwood/metal_slam_01.ogg
+    oga/metalwood/metal_spring_01.ogg
+    oga/metalwood/wood_falling_01.ogg
+    oga/metalwood/wood_falling_05.ogg
+    oga/metalwood/wood_squeak_01.ogg
+
+rubberduck, CC0, https://opengameart.org/content/80-cc0-rpg-sfx
+    oga/rpg80/blade_01.ogg
+    oga/rpg80/blade_02.ogg
+    oga/rpg80/blade_03.ogg
+    oga/rpg80/book_02.ogg
+    oga/rpg80/book_03.ogg
+    oga/rpg80/book_04.ogg
+    oga/rpg80/chain_01.ogg
+    oga/rpg80/chain_02.ogg
+    oga/rpg80/creature_slime_01.ogg
+    oga/rpg80/creature_slime_03.ogg
+    oga/rpg80/item_gem_01.ogg
+    oga/rpg80/item_gem_02.ogg
+    oga/rpg80/item_gem_03.ogg
+    oga/rpg80/item_gem_04.ogg
+    oga/rpg80/lock_02.ogg
+    oga/rpg80/lock_03.ogg
+    oga/rpg80/spell_fire_01.ogg
+    oga/rpg80/spell_fire_02.ogg
+    oga/rpg80/spell_fire_03.ogg
+    oga/rpg80/spell_fire_04.ogg
+    oga/rpg80/spell_fire_05.ogg
+    oga/rpg80/spell_fire_06.ogg
+    oga/rpg80/spell_fire_07.ogg
+
+artisticdude, CC0, https://opengameart.org/content/rpg-sound-pack
+    oga/rpgpack/RPG Sound Pack/battle/sword-unsheathe.wav
+    oga/rpgpack/RPG Sound Pack/battle/sword-unsheathe2.wav
+    oga/rpgpack/RPG Sound Pack/battle/sword-unsheathe3.wav
+    oga/rpgpack/RPG Sound Pack/battle/sword-unsheathe4.wav
+    oga/rpgpack/RPG Sound Pack/battle/sword-unsheathe5.wav
+    oga/rpgpack/RPG Sound Pack/inventory/cloth-heavy.wav
+    oga/rpgpack/RPG Sound Pack/inventory/coin2.wav
+    oga/rpgpack/RPG Sound Pack/inventory/coin3.wav
+    oga/rpgpack/RPG Sound Pack/inventory/metal-small1.wav
+    oga/rpgpack/RPG Sound Pack/inventory/metal-small2.wav
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-sfx
+    oga/sfx100/bell_01.ogg
+    oga/sfx100/door_open.ogg
+    oga/sfx100/glass_04.ogg
+    oga/sfx100/glass_05.ogg
+    oga/sfx100/gong_01.ogg
+    oga/sfx100/gong_02.ogg
+    oga/sfx100/key_open_01.ogg
+    oga/sfx100/key_open_02.ogg
+    oga/sfx100/paper_01.ogg
+    oga/sfx100/paper_02.ogg
+    oga/sfx100/paper_03.ogg
+    oga/sfx100/paper_04.ogg
+    oga/sfx100/plop_01.ogg
+    oga/sfx100/plop_02.ogg
+    oga/sfx100/pot_01.ogg
+    oga/sfx100/pot_02.ogg
+    oga/sfx100/slam_02.ogg
+    oga/sfx100/slam_07.ogg
+    oga/sfx100/splash_02.ogg
+    oga/sfx100/switch_01.ogg
+    oga/sfx100/switch_02.ogg
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-sfx-2
+    oga/sfx100b/sfx100v2_air_01.ogg
+    oga/sfx100b/sfx100v2_air_02.ogg
+    oga/sfx100b/sfx100v2_air_03.ogg
+    oga/sfx100b/sfx100v2_glass_01.ogg
+    oga/sfx100b/sfx100v2_glass_04.ogg
+    oga/sfx100b/sfx100v2_lock_open_01.ogg
+    oga/sfx100b/sfx100v2_metal_hit_01.ogg
+    oga/sfx100b/sfx100v2_stones_01.ogg
+    oga/sfx100b/sfx100v2_switch_01.ogg
+    oga/sfx100b/sfx100v2_wood_hit_03.ogg
+
+artisticdude, CC0, https://opengameart.org/content/swishes-sound-pack
+    oga/swishes/swishes/swish-1.wav
+    oga/swishes/swishes/swish-10.wav
+    oga/swishes/swishes/swish-11.wav
+    oga/swishes/swishes/swish-12.wav
+    oga/swishes/swishes/swish-13.wav
+    oga/swishes/swishes/swish-3.wav
+    oga/swishes/swishes/swish-4.wav
+    oga/swishes/swishes/swish-6.wav
+    oga/swishes/swishes/swish-7.wav
+    oga/swishes/swishes/swish-9.wav
+
+StarNinjas, CC0, https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes
+    oga/sword1/sword - StarNinjas/sword.2.ogg
+    oga/sword2/sword_clash.2.ogg
+    oga/sword2/sword_clash.3.ogg
+    oga/sword2/sword_clash.5.ogg
+    oga/sword2/sword_clash.7.ogg
+    oga/sword2/sword_clash.8.ogg
+
+rubberduck, CC0, https://opengameart.org/content/40-cc0-water-splash-slime-sfx
+    oga/water/bubble_01.ogg
+    oga/water/bubble_02.ogg
+    oga/water/bubble_03.ogg
+    oga/water/loop_bubbles_1.ogg
+    oga/water/slime_05.ogg
+    oga/water/splash_04.ogg
+    oga/water/splash_05.ogg
+    oga/water/splash_07.ogg
+    oga/water/splash_08.ogg
+    oga/water/splash_09.ogg
+    oga/water/splash_10.ogg

@@ -1,0 +1,150 @@
+Space Station 14: a sound pack for Senshi
+
+Recordings by The Space Station 14 contributors and the authors named in the credits file
+Licence: CC BY-SA 3.0, CC BY 3.0, CC BY 4.0 and CC0
+https://github.com/space-wizards/space-station-14
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/ss14.txt
+
+The recordings used
+
+Taken from tgstation, cut from the beginning, CC-BY-SA-3.0, https://github.com/tgstation/tgstation/blob/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a/sound/ai/default/shuttlerecalled.ogg
+    space-station-14/Resources/Audio/Announcements/announce.ogg
+
+Taken from tgstation, CC-BY-SA-3.0, https://github.com/tgstation/tgstation/blob/b327cb667c1ca5d1aa14e6368e66cbfa7b343b9c/sound/ai/default/shuttledock.ogg
+    space-station-14/Resources/Audio/Announcements/shuttle_dock.ogg
+
+By lsprice (freesound.org)., CC-BY-3.0, https://freesound.org/people/lsprice/sounds/88852/
+    space-station-14/Resources/Audio/Construction/place_glass_2.ogg
+
+By lsprice (freesound.org)., CC-BY-3.0, https://freesound.org/people/lsprice/sounds/88853/
+    space-station-14/Resources/Audio/Construction/place_glass_3.ogg
+
+Material by jerry.berumen (freesound.org). Mixed by iaada (GitHub)., CC-BY-4.0, https://freesound.org/people/jerry.berumen/sounds/770810/
+    space-station-14/Resources/Audio/Construction/place_metal_1.ogg
+    space-station-14/Resources/Audio/Construction/place_metal_2.ogg
+    space-station-14/Resources/Audio/Construction/place_metal_3.ogg
+
+buzz_sigh.ogg", "buzz_two.ogg", and "ping.ogg" by /tg/station, CC-BY-SA-3.0, https://github.com/tgstation/tgstation/tree/d6f15fb717e7c047f8befefabb4b7735b3c39a84/sound
+    space-station-14/Resources/Audio/Effects/Cargo/buzz_two.ogg
+    space-station-14/Resources/Audio/Effects/Cargo/ping.ogg
+
+jumps from reason.3.Rev.wav" by martian of Freesound.org. Modified by reversing and altering volume., CC0-1.0, https://freesound.org/people/martian/sounds/19261/
+    space-station-14/Resources/Audio/Effects/adminhelp.ogg
+
+by RunnerPack of Freesound.org, CC-BY-4.0, https://freesound.org/people/RunnerPack/sounds/87040/
+    space-station-14/Resources/Audio/Effects/gateway_off.ogg
+
+Baystation 12 at 23c0d851246ebbaeb0df647318ce9874da895d3d, CC-BY-SA-3.0, https://github.com/Baystation12/Baystation12
+    space-station-14/Resources/Audio/Effects/metal_scrape1.ogg
+
+TGStation at 3df5d3b42bfb6b3b5adba1067ab41f83816255bb, CC-BY-SA-3.0, https://github.com/tgstation/tgstation/blob/3df5d3b42bfb6b3b5adba1067ab41f83816255bb/sound/misc/server-ready.ogg
+    space-station-14/Resources/Audio/Effects/newplayerping.ogg
+
+Clipped by FairlySadPanda (Github) from a sound created by CheChoDj (Freesound), CC-BY-4.0, https://freesound.org/people/CheChoDj/sounds/609353/
+    space-station-14/Resources/Audio/Effects/soft_thump.ogg
+
+Taken from tgstation, Modified by Carrionamita, CC-BY-SA-3.0, https://github.com/tgstation/tgstation/commit/906fb0682bab6a0975b45036001c54f021f58ae7
+    space-station-14/Resources/Audio/Effects/teleport_arrival.ogg
+    space-station-14/Resources/Audio/Effects/teleport_departure.ogg
+
+Bike, Bell Ding, Single, 01-01.wav" byInspectorJ (www.jshaw.co.uk) of Freesound.org; The volume has been reduced., CC-BY-4.0, https://freesound.org/people/InspectorJ/sounds/484344/
+    space-station-14/Resources/Audio/Effects/voteding.ogg
+
+Created by BobTheBoss64 for ParadiseSS13, edited by Darkenson, CC-BY-SA-3.0, https://github.com/ParadiseSS13/Paradise/commit/57eed9777cbd5a31b37fa83f59ad854abb9dc84a
+    space-station-14/Resources/Audio/Items/Lighters/zippo_open.ogg
+
+Taken from FM Synthesis on freesound.org, CC-BY-4.0, https://freesound.org/people/FreqMan/sounds/32683/
+    space-station-14/Resources/Audio/Items/Medical/healthscanner.ogg
+
+Taken from tgstation, CC-BY-SA-3.0, https://github.com/tgstation/tgstation/tree/893e5b0180f3fffe192d2e241325cfac937f5257/sound/items
+    space-station-14/Resources/Audio/Items/Mining/fultext_launch.ogg
+
+Originally 'Pen Clicks and Writing on Paper' created by PDaefaul. Cut, spliced and converted by Krunklehorn., CC0-1.0, https://freesound.org/people/PDaefaul/sounds/631971/
+    space-station-14/Resources/Audio/Items/Paper/paper_scribble3.ogg
+
+Created by newagesoup. Converted from WAV to OGG by Lomcastar, then to mono by crazybrain23., CC-BY-4.0, https://freesound.org/people/newagesoup/sounds/347323/
+    space-station-14/Resources/Audio/Items/Stamp/thick_stamp_sub.ogg
+
+created by Crinkem on Freesound; perryprog (GitHub) downmixed to mono, CC0-1.0, https://freesound.org/people/Crinkem/sounds/492027/
+    space-station-14/Resources/Audio/Items/Toys/card_tube_bonk.ogg
+
+Original sound by vestibule-door on freesound.org, processed by DylanWhittingham, CC0-1.0, https://freesound.org/people/vestibule-door/sounds/668985/
+    space-station-14/Resources/Audio/Items/appraiser.ogg
+
+User MellowAudio on freesound.org. Modified by Tayrtahn on github., CC0-1.0, https://freesound.org/people/MellowAudio/sounds/591485/
+    space-station-14/Resources/Audio/Items/bottle_close1.ogg
+
+User volivieri on freesound.org. Modified by Velcroboy on github. Made mono by perryprog., CC-BY-4.0, https://freesound.org/people/volivieri/sounds/37190/
+    space-station-14/Resources/Audio/Items/bottle_clunk.ogg
+
+User volivieri on freesound.org. Modified by Velcroboy on github. Silence trimmed + made mono by perryprog., CC-BY-4.0, https://freesound.org/people/volivieri/sounds/37190/
+    space-station-14/Resources/Audio/Items/bottle_clunk_2.ogg
+
+Created by SamKolber, shortened and converted to OGG and mono, CC-BY-SA-3.0, https://freesound.org/people/SamKolber/sounds/210022/
+    space-station-14/Resources/Audio/Items/desk_bell_ring.ogg
+
+User LoafDV on freesound.org. Converted to ogg end edited by lzk228, CC-BY-4.0, https://freesound.org/people/LoafDV/sounds/131596/
+    space-station-14/Resources/Audio/Items/newton_cradle.ogg
+
+Created by dslrguide, converted to ogg and mono by Themias, CC0-1.0, https://freesound.org/people/dslrguide/sounds/321484
+    space-station-14/Resources/Audio/Items/pen_click.ogg
+
+Original sound by Nox_Sound on freesound.org. Converted to ogg and edited by themias., CC0-1.0, https://freesound.org/people/Nox_Sound/sounds/556648/
+    space-station-14/Resources/Audio/Items/toolbox_close.ogg
+    space-station-14/Resources/Audio/Items/toolbox_open.ogg
+
+Original sound by kooust on freesound.org. Converted to ogg and edited by themias., CC0-1.0, https://freesound.org/people/kooust/sounds/452712/
+    space-station-14/Resources/Audio/Items/toolbox_remove.ogg
+
+From eris/bay at commit 789ed19064ac42376d2355192cd1069a45a310f1, modified by mirrorcult to be shorter and match airlock timings, CC-BY-SA-3.0, https://github.com/discordia-space/CEV-Eris/commit/789ed19064ac42376d2355192cd1069a45a310f1
+    space-station-14/Resources/Audio/Machines/airlock_close.ogg
+
+/tg/station, CC-BY-SA-3.0, https://github.com/tgstation/tgstation/tree/5f5002b21253354c20ea224be3f604d79299b37e/sound/machines
+    space-station-14/Resources/Audio/Machines/airlock_deny.ogg
+    space-station-14/Resources/Audio/Machines/airlock_open.ogg
+
+by ScarKy0, CC0-1.0, https://github.com/space-wizards/space-station-14/pull/32012
+    space-station-14/Resources/Audio/Machines/airlock_emergencyoff.ogg
+    space-station-14/Resources/Audio/Machines/airlock_emergencyon.ogg
+
+Created by fspera, converted to OGG and modified by chromiumboy., CC0-1.0, https://freesound.org/people/fspera/sounds/528111/
+    space-station-14/Resources/Audio/Machines/double_ring.ogg
+
+dakamakat on freesound.org, CC0-1.0, https://freesound.org/people/Dakamakat/sounds/717370/
+    space-station-14/Resources/Audio/Machines/id_insert.ogg
+
+Skyrat-SS13, CC-BY-SA-3.0, https://github.com/Skyrat-SS13/Skyrat-tg/blob/3f6099bbc3c2afdc609bf1991c2f06297a0f13c2/modular_skyrat/modules/aesthetics/lightswitch/sound/lightswitch.ogg
+    space-station-14/Resources/Audio/Machines/lightswitch.ogg
+
+Created by BasedUser#2215 on discord, CC0-1.0, https://discord.com/channels/310555209753690112/536955542913024015/1066824680188690452
+    space-station-14/Resources/Audio/Machines/quickbeep.ogg
+
+pan14 on freesound.org, CC0-1.0, https://freesound.org/people/steaq/sounds/509249/
+    space-station-14/Resources/Audio/Machines/scan_finish.ogg
+
+Created by Tomlija, converted to OGG and modified by themias., CC-BY-3.0, https://freesound.org/people/Tomlija/sounds/99565/
+    space-station-14/Resources/Audio/Machines/shutter.ogg
+
+Taken from /tg/station, CC-BY-SA-3.0, https://github.com/tgstation/tgstation/blob/d4f678a1772007ff8d7eddd21cf7218c8e07bfc0/sound/items/timer.ogg
+    space-station-14/Resources/Audio/Machines/timer.ogg
+
+/tg/station, CC-BY-SA-3.0, https://github.com/tgstation/tgstation/blob/3eeba3899f22638595333c63b7b7433001f91bb2/sound/machines/eject.ogg
+    space-station-14/Resources/Audio/Machines/tray_eject.ogg
+
+Taken from TG station., CC-BY-SA-3.0, https://github.com/tgstation/tgstation/tree/d4f678a1772007ff8d7eddd21cf7218c8e07bfc0
+    space-station-14/Resources/Audio/Machines/twobeep.ogg
+
+hubismal on GitHub, CC-BY-3.0, https://github.com/space-wizards/space-station-14/commit/3421e4f4de2613df1e92a4169a778335bc9faac4
+    space-station-14/Resources/Audio/Machines/vending_jingle.ogg
+
+Taken from SciFiSounds via freesound.org, edit by august-sun(GitHub)/augustsun(Discord), CC-BY-SA-3.0, https://freesound.org/people/SciFiSounds/sounds/529925/
+    space-station-14/Resources/Audio/Misc/woosh.ogg
+
+Made by el_boss, edited by mirrorcult, CC0-1.0, https://freesound.org/people/el_boss/sounds/677861/
+    space-station-14/Resources/Audio/UserInterface/click.ogg
+
+Made by MATRIXXX_, edited by metalgearsloth, CC0-1.0, https://freesound.org/people/MATRIXXX_/sounds/703884/
+    space-station-14/Resources/Audio/UserInterface/hover.ogg

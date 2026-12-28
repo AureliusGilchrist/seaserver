@@ -1,0 +1,90 @@
+SuperTux: a sound pack for Senshi
+
+Recordings by The SuperTux team
+Licence: GPL 2+ and CC BY-SA
+https://www.supertux.org
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/supertux.txt
+
+The recordings used
+
+self-made by wansti, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/bigjump.wav
+    supertux/data/sounds/jump.wav
+    supertux/data/sounds/trampoline.wav
+    supertux/data/sounds/willowisp.wav
+    supertux/data/sounds/wood.wav
+
+replaced with a self-made sound submitted by Yaniel, GPLv2+CC-by-sa, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/brick.wav
+
+Replaced by a self-made, almost identical sound by wansti, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/coin.wav
+
+the SuperTux team, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/coin2.ogg
+    supertux/data/sounds/coins_cleared.ogg
+    supertux/data/sounds/excellent.wav
+    supertux/data/sounds/retro_fall.wav
+    supertux/data/sounds/savebell2.wav
+    supertux/data/sounds/savebell_low.wav
+    supertux/data/sounds/thud.ogg
+
+remixed by weluvgoatz, originally created by fluerescence, licensed under CC0, from https://freesound.org/people/fleurescence/sounds/573153/, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/crystallo-pop.ogg
+
+remixed by weluvgoatz, originally created by cyoung510, licensed under CC0, from https://freesound.org/people/cyoung510/sounds/521242/, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/crystallo-shardhit.ogg
+
+self-made by sommer, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/darthit.wav
+
+added Fri May 14 05:24:24 2004 UTC by sik0fewl. Message was "added sounds from Nathan McCoy" -sommer 22:43, 4 Jan 2007 (CET), GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/fall.wav
+    supertux/data/sounds/lifeup.wav
+    supertux/data/sounds/shoot.wav
+
+submitted as GPL by Bastian Zapf, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/fire-flower.wav
+
+replaced by wansti "new backflip sound (not perfect but much better than the old one)", GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/flip.wav
+
+self-made by wansti, replaced grow.wav, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/grow.ogg
+
+CC0, source http://freesound.org/people/Q.K./sounds/56271/, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/gulp.wav
+
+self-made by WolfgangB GPLv2+CC-by-sa, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/hop.ogg
+    supertux/data/sounds/locked.ogg
+    supertux/data/sounds/switch.ogg
+
+self-made by MatzeB, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/hurt.wav
+
+replaced with a self-made sound by Some_Person, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/iceblock_bump.wav
+    supertux/data/sounds/squish.wav
+    supertux/data/sounds/stomp.wav
+
+self-made sound by Wansti, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/invincible_start.ogg
+
+replaced with a self-made sound by wansti, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/skid.wav
+
+created by plasterbrain, licensed under CC0, from https://freesound.org/people/plasterbrain/sounds/397355/, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/tada.ogg
+
+replaced with Yaniel's sound, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/upgrade.wav
+
+submitted as GPL by Ricardo Cruz, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/warp.wav
+
+added by MatzeB, GPL 2+ or CC BY-SA, where the note names no other
+    supertux/data/sounds/willocatch.wav

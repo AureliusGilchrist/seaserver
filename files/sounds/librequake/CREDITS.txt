@@ -1,0 +1,54 @@
+LibreQuake: a sound pack for Senshi
+
+Recordings by The LibreQuake contributors
+Licence: BSD 3-Clause
+https://github.com/lavenderdotpet/LibreQuake
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/librequake.txt
+
+The recordings used
+
+the LibreQuake contributors, BSD 3-Clause, https://github.com/lavenderdotpet/LibreQuake
+    LibreQuake/lq1/sound/ambience/water1.wav
+    LibreQuake/lq1/sound/buttons/airbut1.wav
+    LibreQuake/lq1/sound/buttons/switch02.wav
+    LibreQuake/lq1/sound/buttons/switch04.wav
+    LibreQuake/lq1/sound/buttons/switch21.wav
+    LibreQuake/lq1/sound/doors/basetry.wav
+    LibreQuake/lq1/sound/doors/baseuse.wav
+    LibreQuake/lq1/sound/doors/ddoor1.wav
+    LibreQuake/lq1/sound/doors/ddoor2.wav
+    LibreQuake/lq1/sound/doors/drclos4.wav
+    LibreQuake/lq1/sound/doors/hydro2.wav
+    LibreQuake/lq1/sound/doors/medtry.wav
+    LibreQuake/lq1/sound/doors/meduse.wav
+    LibreQuake/lq1/sound/doors/runetry.wav
+    LibreQuake/lq1/sound/doors/runeuse.wav
+    LibreQuake/lq1/sound/doors/stndr2.wav
+    LibreQuake/lq1/sound/doors/winch2.wav
+    LibreQuake/lq1/sound/items/health1.wav
+    LibreQuake/lq1/sound/items/r_item1.wav
+    LibreQuake/lq1/sound/items/r_item2.wav
+    LibreQuake/lq1/sound/misc/basekey.wav
+    LibreQuake/lq1/sound/misc/medkey.wav
+    LibreQuake/lq1/sound/misc/menu1.bak.wav
+    LibreQuake/lq1/sound/misc/r_tele1.wav
+    LibreQuake/lq1/sound/misc/r_tele4.wav
+    LibreQuake/lq1/sound/misc/runekey.wav
+    LibreQuake/lq1/sound/misc/secret.wav
+    LibreQuake/lq1/sound/misc/trigger1.wav
+    LibreQuake/lq1/sound/misc/water2.wav
+    LibreQuake/lq1/sound/plats/medplat1.wav
+    LibreQuake/lq1/sound/plats/medplat2.wav
+    LibreQuake/lq1/sound/plats/plat1.wav
+    LibreQuake/lq1/sound/plats/plat2.wav
+    LibreQuake/lq1/sound/plats/train2.wav
+    LibreQuake/lq1/sound/weapons/ax1.wav
+    LibreQuake/lq1/sound/weapons/bounce.wav
+    LibreQuake/lq1/sound/weapons/guncock.wav
+    LibreQuake/lq1/sound/weapons/lock4.wav
+    LibreQuake/lq1/sound/weapons/pkup.wav
+    LibreQuake/lq1/sound/weapons/ric1.wav
+    LibreQuake/lq1/sound/weapons/tink1.wav

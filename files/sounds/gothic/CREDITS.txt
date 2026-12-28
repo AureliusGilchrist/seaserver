@@ -1,0 +1,81 @@
+Nocturne: a sound pack for Senshi
+
+Recordings by Versilian Studios (VCSL), rubberduck, artisticdude and qubodup
+Licence: CC0
+https://github.com/sgossner/VCSL
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/gothic.txt
+
+The recordings used
+
+Versilian Studios LLC and contributors, CC0, https://github.com/sgossner/VCSL
+    VCSL/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud Pedal/Rode_Pedal_D#1.wav
+    VCSL/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_A2.wav
+    VCSL/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_A3.wav
+    VCSL/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_C2.wav
+    VCSL/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_D#2.wav
+    VCSL/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_D#3.wav
+    VCSL/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_D#4.wav
+    VCSL/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_F#3.wav
+    VCSL/Aerophones/Edge-blown Aerophones/Pipe Organ/Loud/Rode_Man3Open_F#4.wav
+    VCSL/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#2_rr1.wav
+    VCSL/Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#3_rr1.wav
+    VCSL/Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_A#2_rr1_Main.wav
+    VCSL/Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_A#3_rr1_Main.wav
+    VCSL/Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_A#4_rr1_Main.wav
+    VCSL/Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_C5_rr1_Main.wav
+    VCSL/Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_D2_rr1_Main.wav
+    VCSL/Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_D3_rr1_Main.wav
+    VCSL/Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_D4_rr1_Main.wav
+    VCSL/Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_E3_rr1_Main.wav
+    VCSL/Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_E4_rr1_Main.wav
+    VCSL/Idiophones/Struck Idiophones/Tubular Bells 1/chimes_A#3_pp_rr1.wav
+    VCSL/Idiophones/Struck Idiophones/Tubular Bells 1/chimes_D3_ff_rr1.wav
+    VCSL/Idiophones/Struck Idiophones/Tubular Bells 1/chimes_D4_ff_rr2.wav
+    VCSL/Idiophones/Struck Idiophones/Tubular Bells 1/chimes_D4_p_rr1.wav
+
+Iwan 'qubodup' Gabovitch, CC0, https://opengameart.org/content/door-open-door-close-set
+    doors/qubodup-DoorSet/ogg/qubodup-DoorClose01.ogg
+    doors/qubodup-DoorSet/ogg/qubodup-DoorClose07.ogg
+    doors/qubodup-DoorSet/ogg/qubodup-DoorOpen07.ogg
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+    metalwood/door_open_01.ogg
+    metalwood/keys_03.ogg
+    metalwood/lock_open_01.ogg
+    metalwood/metal_close_01.ogg
+    metalwood/metal_hit_01.ogg
+    metalwood/metal_open_01.ogg
+    metalwood/wood_close_01.ogg
+    metalwood/wood_hit_08.ogg
+
+rubberduck, CC0, https://opengameart.org/content/80-cc0-rpg-sfx
+    rpg80/book_02.ogg
+    rpg80/book_04.ogg
+    rpg80/chain_01.ogg
+    rpg80/chain_02.ogg
+    rpg80/chain_03.ogg
+    rpg80/item_gem_02.ogg
+    rpg80/item_gem_03.ogg
+    rpg80/item_stone_01.ogg
+    rpg80/item_stone_02.ogg
+    rpg80/item_stone_03.ogg
+    rpg80/item_stone_04.ogg
+    rpg80/lock_01.ogg
+    rpg80/lock_02.ogg
+
+artisticdude, CC0, https://opengameart.org/content/rpg-sound-pack
+    rpgpack/RPG Sound Pack/inventory/cloth.wav
+    rpgpack/RPG Sound Pack/inventory/metal-small1.wav
+
+rubberduck, CC0, https://opengameart.org/content/100-cc0-sfx
+    sfx100/door_01.ogg
+    sfx100/door_02.ogg
+
+artisticdude, CC0, https://opengameart.org/content/swishes-sound-pack
+    swishes/swishes/swish-3.wav
+    swishes/swishes/swish-5.wav
+    swishes/swishes/swish-8.wav
+    swishes/swishes/swish-9.wav

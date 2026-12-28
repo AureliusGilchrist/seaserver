@@ -1,0 +1,71 @@
+Open Surge: a sound pack for Senshi
+
+Recordings by Alexandre Martins, Mateus Reis, Colin Beard, Carlos Quinones, Alexandre Almeida and others (Open Surge)
+Licence: CC BY 3.0, CC BY 4.0 and CC0
+https://opensurge2d.org
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/opensurge.txt
+
+The recordings used
+
+Alexandre Almeida (M374LX), CC-BY-4.0, m374lx.users.sourceforge.net
+    opensurge/samples/1up.ogg
+    opensurge/samples/damaged.wav
+    opensurge/samples/pause_appear.wav
+    opensurge/samples/pause_cancel.wav
+    opensurge/samples/pause_confirm.wav
+    opensurge/samples/pause_highlight.wav
+
+Mateus Reis (KZR), CC-BY-3.0
+    opensurge/samples/bigring.wav
+    opensurge/samples/brake.wav
+    opensurge/samples/checkpoint.wav
+    opensurge/samples/choose.wav
+    opensurge/samples/collectible_count.wav
+    opensurge/samples/collectible_loss.wav
+    opensurge/samples/door1.wav
+    opensurge/samples/door2.wav
+    opensurge/samples/endsign.wav
+    opensurge/samples/pipe_in.wav
+    opensurge/samples/pipe_out.wav
+    opensurge/samples/power_pluggy_exit.wav
+    opensurge/samples/powerup.wav
+    opensurge/samples/return.wav
+    opensurge/samples/secret.wav
+    opensurge/samples/select.wav
+    opensurge/samples/skaterbug.wav
+    opensurge/samples/springfling.wav
+    opensurge/samples/switch.wav
+    opensurge/samples/trotada.wav
+    opensurge/samples/tube.wav
+
+Colin Beard (SilverstepP), CC-BY-3.0
+    opensurge/samples/bubbleget.wav
+    opensurge/samples/cash.wav
+    opensurge/samples/shield.wav
+    opensurge/samples/thundershield.wav
+
+Carlos Quinones (MoonDeLaAxel), CC-BY-4.0, github.com/MoonDeLaAxel
+    opensurge/samples/charge.wav
+    opensurge/samples/collectible.wav
+
+d1337r, CC-BY-3.0
+    opensurge/samples/deny.wav
+
+Alexandre Martins (alemart), CC-BY-3.0
+    opensurge/samples/power_pluggy_enter.wav
+    opensurge/samples/slide.wav
+    opensurge/samples/spikes_disappearing.wav
+    opensurge/samples/talk.wav
+    opensurge/samples/zipline.wav
+    opensurge/samples/zipline2.wav
+
+Carlos Quinones (MoonDeLaAxel), CC-BY-3.0, github.com/MoonDeLaAxel
+    opensurge/samples/release.wav
+    opensurge/samples/spring.wav
+
+little_dog4000, CC0-1.0, freesound.org
+    opensurge/samples/teleport_appear.wav
+    opensurge/samples/teleport_disappear.wav

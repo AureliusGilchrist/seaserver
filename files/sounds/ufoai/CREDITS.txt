@@ -1,0 +1,61 @@
+UFO: Alien Invasion: a sound pack for Senshi
+
+Recordings by Christian Hoffmann, Gren and the UFO:AI team
+Licence: CC BY-SA 3.0, CC BY 3.0 and GPL 2+
+https://ufoai.org
+
+Changed for Senshi: cut to length, tuned, layered, some with a room added, levelled, stored as Ogg Vorbis. Where a
+recording is under CC BY-SA or the GPL, the clips made from it are under the same licence.
+How every clip is made: senshi-unreal/Scripts/open-sounds/packs/ufoai.txt
+
+The recordings used
+
+Karen Rei Pease, GNU General Public License 2.0
+    ufoai/base/sound/ambience/jingle2.ogg
+    ufoai/base/sound/misc/roundstart.ogg
+
+Christian "Crystan" Hoffmann, Creative Commons Attribution-Share Alike 3.0
+    ufoai/base/sound/doors/door1-close.ogg
+    ufoai/base/sound/doors/door1-open.ogg
+    ufoai/base/sound/doors/door2-close.ogg
+    ufoai/base/sound/doors/door2-open.ogg
+    ufoai/base/sound/geoscape/build-place.ogg
+    ufoai/base/sound/geoscape/combat-airlaser-fast.ogg
+    ufoai/base/sound/geoscape/combat-airplasma-fast.ogg
+    ufoai/base/sound/geoscape/info.ogg
+    ufoai/base/sound/geoscape/mail.ogg
+    ufoai/base/sound/geoscape/newmission.ogg
+    ufoai/base/sound/geoscape/promotion.ogg
+    ufoai/base/sound/geoscape/ufolost.ogg
+    ufoai/base/sound/geoscape/ufospotted.ogg
+    ufoai/base/sound/misc/lobbyprivmsg.ogg
+    ufoai/base/sound/misc/popup.ogg
+    ufoai/base/sound/misc/talk.ogg
+    ufoai/base/sound/ui/beep1.ogg
+    ufoai/base/sound/ui/beep2.ogg
+    ufoai/base/sound/ui/click1.ogg
+    ufoai/base/sound/ui/click2.ogg
+    ufoai/base/sound/ui/click3.ogg
+    ufoai/base/sound/ui/click4.ogg
+    ufoai/base/sound/ui/click_down.ogg
+    ufoai/base/sound/ui/click_up.ogg
+    ufoai/base/sound/ui/item-drag.ogg
+    ufoai/base/sound/ui/item-drop.ogg
+    ufoai/base/sound/weapons/grenade-bounce.ogg
+    ufoai/base/sound/weapons/grenade-pin.ogg
+    ufoai/base/sound/weapons/irgoggles.ogg
+    ufoai/base/sound/weapons/laser-small.ogg
+    ufoai/base/sound/weapons/medikit.ogg
+    ufoai/base/sound/weapons/melee-swoosh.ogg
+    ufoai/base/sound/weapons/plasma-medium.ogg
+    ufoai/base/sound/weapons/reload-nail.ogg
+    ufoai/base/sound/weapons/reload-pistol.ogg
+    ufoai/base/sound/weapons/reload-shotgun.ogg
+    ufoai/base/sound/weapons/reload-smg.ogg
+
+Christian Crystan Hoffmann, Creative Commons Attribution-Share Alike 3.0
+    ufoai/base/sound/doors/door3-close.ogg
+    ufoai/base/sound/doors/door3-open.ogg
+
+Martin Gerhardy, GNU General Public License 2.0 or later, http://www.pdsounds.org/sounds/tram_doors_open_and_close_hiss_and_beeping
+    ufoai/base/sound/doors/open_close.ogg
